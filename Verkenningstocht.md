@@ -1,0 +1,4 @@
+Na de opdracht voorgeschoteld te hebben gekregen, mochten we de datasets gaan onderzoeken. Ik kwam al snel uit bij gebruikersdoel, wat mij best wel interessant klonk. Ik kwam met een snelle visualisatie in de tool van Socrata erachter dat de data voornamelijk een kant op weegt. 
+
+
+Hier wil ik betaalmethodes aan toevoegen, want ik ben erg benieuwd waar in Amsterdam bepaalde betaalmethodes populairder zijn. Daarvoor heb ik alleen wel wat locatiedata nodig, en dat kostte nog wel wat moeite. De meeste datasets met locatiedata zijn namelijk allemaal opgesplitst in type parkeergebied, maar gelukkig is er eentje die de adressen van de parkeergebieden laat zien. Nu hoop ik maar dat ik dit kan samenvoegen met de rest van mijn data, zodat ik er een mooi samenhangend geheel van kan maken.
