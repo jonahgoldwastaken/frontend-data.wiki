@@ -1,6 +1,20 @@
+## Korte samenvatting
+
 De Volkskrant heeft ons gevraagd een dataset van het RDW over parkeerdata door te spitten, te kijken naar interessante observaties en daarvan een datavisualisatie te maken. De journalisten van de Volkskrant zouden daar dan eventueel een krantenartikel over kunnen schrijven, mits de datavisualisatie interessante ingevingen met zich meebrengt.
+
+## Opdrachtgever
+
+De opdrachtgever is _De_ Volkskrant. De Volkskrant is een van de grootste kranten in Nederland. Met ruim 300.000 lezers, waarvan ongeveer 200.000 fysiek de krant op de deurmat krijgen, hebben ze een erg groot publiek. Ze noemen zichzelf een objectieve krant, en hebben sinds het begin van de coronacrisis een grote toename aan bezoekers aan hun website gezien. Die 300.000 lezers waren namelijk een half jaar geleden nog 250.000.
+
+## Opdracht
+
+De Volkskrant heeft een lijst met 37 datasets over parkeerdata in Nederland van het RDW gegeven om door te spitten en interessante observaties uit te halen. De taak dus om uit te zoeken welke datasets interessant lijken, die op te schonen en bruikbaar te maken voor een datavisualisatie. Dit ga ik doen met functional programming patterns die stuk voor stuk alle data klaarmaken voor gebruik.
+
+## Afbakeningen
+
+De uiteindelijke observaties moeten gaan over Amsterdam zelf. Het is dus zaak dat de data zo wordt gefilterd dat alleen de datapunten uit Amsterdam gebruikt worden. Daarnaast lijkt het mij erg interessant om in te gaan op voornamelijk locatiegebonden verschillen in de data. Ik heb even kort in de data gekeken, en daar staat data in over het betaalgedrag van mensen bij parkeerplaatsen en de reden voor het parkeren. Dat lijkt me erg interessant, dus wil ik hier verder onderzoek naar doen.
 
 ## Oplevering
 
 - Een product dat de data van het RDW opschoont, organiseert en daarmee dus bruikbaar maakt.
-- Deze wiki, die het proces uitlicht.
+- Deze wiki, met de voortgang, gebruikte functional patterns, leermomenten, en andere zaken die hierbij passen.
