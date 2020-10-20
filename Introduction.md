@@ -1,1 +1,0 @@
-Welcome to my process log for the subject Functional Programming. This log contains the progress I took to conclude the subject Functional Programming.
