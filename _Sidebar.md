@@ -1,6 +1,6 @@
 # Inhoudsopgave
 
-[Introductie](https://github.com/theonejonahgold/functional-programming/wiki/Introductie)
+[Introductie 🐵](https://github.com/theonejonahgold/functional-programming/wiki/Introductie-🐵)
 
 [Debriefing](https://github.com/theonejonahgold/functional-programming/wiki/Debriefing)
 
