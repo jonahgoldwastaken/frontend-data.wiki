@@ -1,6 +1,6 @@
 ## Korte samenvatting
 
-De Volkskrant heeft ons gevraagd een dataset van het RDW over parkeerdata door te spitten, te kijken naar interessante observaties en daarvan een datavisualisatie te maken. De journalisten van de Volkskrant zouden daar dan eventueel een krantenartikel over kunnen schrijven, mits de datavisualisatie interessante ingevingen met zich meebrengt.
+De Volkskrant heeft ons gevraagd een dataset van het RDW over parkeerdata door te spitten, te kijken naar interessante observaties en daarvan een datavisualisatie te maken. De journalisten van de Volkskrant zouden daar dan eventueel een krantenartikel over kunnen schrijven, mits de datavisualisatie interessante ingevingen met zich meebrengt. Ik wil onderzoek gaan doen naar prijsverschillen tussen de parkeergelegenheden binnen en buiten de randstad, en wil daarbij locatie, tarieven per minuut, betaalmethodes van klanten en openingstijden betrekken om zo hopelijk een compleet en interessante visualisatie te kunnen maken.
 
 ## Opdrachtgever
 
