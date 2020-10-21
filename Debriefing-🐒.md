@@ -10,11 +10,22 @@ De opdrachtgever is _De_ Volkskrant. De Volkskrant is een van de grootste krante
 
 De Volkskrant heeft een lijst met 37 datasets over parkeerdata in Nederland van het RDW gegeven om door te spitten en interessante observaties uit te halen. De taak dus om uit te zoeken welke datasets interessant lijken, die op te schonen en bruikbaar te maken voor een datavisualisatie. Dit ga ik doen met functional programming patterns die stuk voor stuk alle data klaarmaken voor gebruik.
 
-## Afbakeningen
-
-De uiteindelijke observaties moeten gaan over Amsterdam zelf. Het is dus zaak dat de data zo wordt gefilterd dat alleen de datapunten uit Amsterdam gebruikt worden. Daarnaast lijkt het mij erg interessant om in te gaan op voornamelijk locatiegebonden verschillen in de data. Ik heb even kort in de data gekeken, en daar staat data in over het betaalgedrag van mensen bij parkeerplaatsen en de reden voor het parkeren. Dat lijkt me erg interessant, dus wil ik hier verder onderzoek naar doen.
-
 ## Oplevering
 
 - Een product dat de data van het RDW opschoont, organiseert en daarmee dus bruikbaar maakt.
 - Deze wiki, met de voortgang, gebruikte functional patterns, leermomenten, en andere zaken die hierbij passen.
+
+## Onderzoek
+
+Voordat ik de data op kan schonen, moet ik eerst kijken naar welke data beschikbaar is. De data omvat namelijk veel aspecten op het gebied van parkeren, van locaties van parkeerplaatsen tot welke betaalmethode is gebruikt om te betalen voor de parkeerplek. Er is ook veel informatie over de tarieven die worden gehanteerd, en dat lijkt mij zelf erg interessant.
+
+### Onderzoeksvraag
+
+Hoe groot is het verschil in prijstarief voor parkeergelegenheden binnen en buiten de randstad?
+
+### Deelvragen
+
+- Wat zijn de tarieven van alle parkeergelegenheden, per minuut?
+- Zijn de gebruikte betaalmethodes op een manier te categoriseren met andere data, zoals exploitant, locatie en/of minuuttarief?
+- Waar bevinden parkeergelegenheden zich in Nederland?
+- Wanneer zijn de parkeergelegenheden open?
