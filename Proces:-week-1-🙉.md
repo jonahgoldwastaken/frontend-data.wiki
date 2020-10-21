@@ -50,7 +50,7 @@ Ik weet niet zo heel goed hoe ik nu verder alles moet aanpakken. Ik kan in princ
 
 ### Wat ga ik morgen doen
 
-- Verder oefenen met de survey data
 - Projectstructuur consistent maken
-- Procesboek verder vullen met onderzoek over de API van het RDW
+- Verder oefenen met de survey data
 - Wat schrijven over Functional Patterns
+- ~Procesboek verder vullen met onderzoek over de API van het RDW~
