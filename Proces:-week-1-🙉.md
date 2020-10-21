@@ -1,23 +1,25 @@
+# Proces log week 1
+
 ## 📅 Maandag 19 oktober
 
-### Wat heb ik vandaag gedaan?
+### Wat heb ik vandaag gedaan
 
 - Repo aangemaakt
 - Codestructuur opgezet
 - Deze wiki opgezet
 - Among us gespeeld
 
-### Waar loop ik vast?
+### Waar loop ik vast
 
 Wat wordt de opzet van deze wiki? Wat moet ik hier in kwijt? Waarschijnlijk komt dat de komende dagen, maar op dit moment is het nogal vaag.
 
-### Wat ga ik morgen doen?
+### Wat ga ik morgen doen
 
 Weet ik nog niet, dat horen we morgen pas.
 
 ## 📅 Dinsdag 20 oktober
 
-### Wat heb ik vandaag gedaan?
+### Wat heb ik vandaag gedaan
 
 - Debriefing geschreven
 - JSON Data gemaakt van de survey CSV om mee te oefenen
@@ -25,28 +27,28 @@ Weet ik nog niet, dat horen we morgen pas.
 - Datasets onderzocht, gekeken naar mogelijke thema's om onderzoek naar te doen.
 - Documentatie van de RDW API bekeken.
 
-### Waar loop ik vast?
+### Waar loop ik vast
 
 Op dit moment nog niets, maar ik heb het gevoel dat ik wel vast ga lopen met mijn thema. Op dit moment heb ik nog geen onderzoeksvraag, en weet ik ook niet waar ik heen wil met mijn data.
 
-### Wat ga ik morgen doen?
+### Wat ga ik morgen doen
 
 Verder kijken naar de mogelijke datasets, en mijn debriefing aanpassen hierop zodat er een concrete onderzoeksvraag uit komt.
 
 ## 📅 Woensdag 21 oktober
 
-### Wat heb ik vandaag gedaan?
+### Wat heb ik vandaag gedaan
 
 - Beschikbare data verder onderzocht en gekeken naar wat een mogelijk leuk thema is om te onderzoeken.
 - Debriefing aangevuld met een onderzoeksvraag, het eerder ingevulde thema weggehaald.
 - Mijn [practice](https://github.com/theonejonahgold/functional-programming/commit/c2bda68bd7cb2854dd2c2157dced86fa7886e605) [code](https://github.com/theonejonahgold/functional-programming/commit/4dada7aa2625cca499bf0cc71abc31cf087687f5) [verder](https://github.com/theonejonahgold/functional-programming/commit/e81cb372960aecceb22d6e5b91f1e73d53962a66) [opgeschoond](https://github.com/theonejonahgold/functional-programming/commit/a94d05ac2079f5cfb0dd1489087a05722a28aa87) met onder andere wat nieuwe [functies](https://github.com/theonejonahgold/functional-programming/blob/c143bb9c800d7b2099371e04c941da87f1392b38/src/clean-up-practice.ts#L103).
 - Een begin van de README geschreven.
 
-### Waar loop ik vast?
+### Waar loop ik vast
 
 Ik weet niet zo heel goed hoe ik nu verder alles moet aanpakken. Ik kan in principe alle data binnenhalen en daarmee aan de slag gaan, maar heb ik wel echt alle data nodig? Kan ik niet wat van de filters die in de API inbegrepen zijn alvast gebruiken om de data verder te filteren?
 
-### Wat ga ik morgen doen?
+### Wat ga ik morgen doen
 
 - De data inladen en onderzoeken
 - Procesboek verder vullen met onderzoek over de API van het RDW
