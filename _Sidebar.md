@@ -4,8 +4,10 @@
 
 [Debriefing 🐒](https://github.com/theonejonahgold/functional-programming/wiki/Debriefing-🐒)
 
+[Proces: week 1 🙉](https://github.com/theonejonahgold/functional-programming/wiki/Proces:-week-1-🙉)
+
 ***
 
 ## Work in progress
 
-[Verkenningstocht](https://github.com/theonejonahgold/functional-programming/wiki/Verkenningstocht)
+[Data-onderzoek](https://github.com/theonejonahgold/functional-programming/wiki/Data-onderzoek)
