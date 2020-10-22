@@ -54,3 +54,21 @@ Ik weet niet zo heel goed hoe ik nu verder alles moet aanpakken. Ik kan in princ
 - Verder oefenen met de survey data
 - Wat schrijven over Functional Patterns
 - ~Procesboek verder vullen met onderzoek over de API van het RDW~
+
+## 📅 Donderdag 22 oktober
+
+### Wat heb ik gedaan
+
+- Complete refactor doorgevoerd, alles is nu netjes op z'n plek en grotendeels algemeen bruikbaar.
+- Begonnen met het verwerken van de huisdieren-kolom
+
+### Waar loop ik vast
+
+Hoe ik überhaupt die huisdieren kolom verwerkt ga krijgen, dat wordt echt hels.
+
+### Wat ga ik morgen doen
+
+Voordat ik over morgen begin, wil ik nog even tussendoor zeggen dat ik in de avond de documentatie voor de practice code ga schrijven in mijn wiki en, als ik eraan toe kom, mijn README verder af ga schrijven.
+
+- Schrijven over de Functional Patterns die ik gebruik.
+- Huisdier verwerking afmaken.
