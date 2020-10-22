@@ -53,4 +53,4 @@ Hier heb ik de spullen die nodig zijn voor specifieke use cases neergezet, denk 
 
 Hier komt de uiteindelijke verwerking van de data terecht. De modules bevatten functional chains die de data omzetten naar wat het moet wezen. Met nog een kleine [tip van Laurens](bericht_laurens.jpg) heb ik nog wat aanpassingen gemaakt om een dataset-functie [nog abstracter](https://github.com/theonejonahgold/functional-programming/blob/main/src/utilities/data.ts) te maken. Misschien moet de naam van de functie nog wel even veranderd worden. 🤔
 
-Al met al is deze refactor dus erg goed geslaagd. Ik heb functional chaining, projectorganisatie en pure functions toegepast om de code-base consistent te krijgen. Op naar de volgende kolom!
+Al met al is deze refactor dus erg goed geslaagd. Ik heb functional chaining, projectorganisatie en pure functions toegepast om de code-base consistent te krijgen. Nu nog de TSDoc weer toevoegen, maar dat is bijzaak. Op naar de volgende kolom!
