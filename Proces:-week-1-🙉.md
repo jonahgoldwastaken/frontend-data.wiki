@@ -72,3 +72,21 @@ Voordat ik over morgen begin, wil ik nog even tussendoor zeggen dat ik in de avo
 
 - Schrijven over de Functional Patterns die ik gebruik.
 - Huisdier verwerking afmaken.
+
+
+## 📅 Vrijdag 23 oktober
+
+### Wat heb ik gedaan
+
+- Ik ben verder gedaan met het verwerken van de huisdieren-kolom.
+- Nadat ik erachter kwam dat mijn code een andere structuur nodig had om de huisdieren-kolom te kunnen maken, ben ik hiermee aan de slag gegaan. Geen grote rewrite, maar voornamelijk modules herschreven.
+
+### Waar loop ik vast
+
+Ik loop vast bij het vinden van een manier om de data netjes te verwerken. Ik ben er ook wel blind in gegaan en probeer tot nu gaandeweg de data op een manier netjes te krijgen.
+
+### Wat ga ik van het weekend doen
+
+- Een structuur maken voor de huisdieren-data om de ruwe data naartoe te vormen.
+- Proberen dit te verwerken, voor zover ik daar zin in heb in het weekend.
+- Mijn wiki afschrijven voor deze week, met focus op het afronden van de practice-pagina.
