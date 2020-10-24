@@ -54,3 +54,37 @@ Hier heb ik de spullen die nodig zijn voor specifieke use cases neergezet, denk 
 Hier komt de uiteindelijke verwerking van de data terecht. De modules bevatten functional chains die de data omzetten naar wat het moet wezen. Met nog een kleine [tip van Laurens](bericht_laurens.jpg) heb ik nog wat aanpassingen gemaakt om een dataset-functie [nog abstracter](https://github.com/theonejonahgold/functional-programming/blob/main/src/utilities/data.ts) te maken. Misschien moet de naam van de functie nog wel even veranderd worden. 🤔
 
 Al met al is deze refactor dus erg goed geslaagd. Ik heb functional chaining, projectorganisatie en pure functions toegepast om de code-base consistent te krijgen. Nu nog de TSDoc weer toevoegen, maar dat is bijzaak. Op naar de volgende kolom!
+
+## Huisdieren
+
+De huisdieren-kolom is ontzettend uitdagend, want de kolom bevat erg veel edge cases. De vraag was om de huisdieren te onderscheiden met een puntkomma, en het type huisdier en de naam te onderscheiden met een dubbele punt. Niemand heeft zich echter aan deze structuur gehouden.
+
+De antwoorden zijn zo willekeurig, dat het bijna onmogelijk is om een consistente stijl hieruit te krijgen. De mogelijkheid is er echter wel, dus het is een leuke uitdaging voor mij. De edge cases zijn onder andere:
+
+- Alleen soort huisdier opgegeven
+- Hoeveelheid van soort huisdier bij verschillende ouders, met het aantal erbij.
+- Geen scheidingstekens tussen huisdieren.
+- Huisdiernamen voor het soort bij sommigen, huisdiernamen achter het soort bij anderen.
+
+Het is dus duidelijk dat ik eerst de type huisdieren uit de strings moet halen, en de aantallen moet kunnen aantonen.
+
+Ik schrijf dit proces pas achteraf, dus heb veel tijd lopen verdoen met het uitvinden van de manier om de data te verwerken, voordat ik de data überhaupt heb doorgespit.
+
+### Bouwstenen verwerken
+
+Allereerst probeerde ik de functions die ik al had geschreven toe te passen op de data. Ik wilde kijken hoe ver ik zou komen. Deze tactiek was van korte duur, want het enige wat ik voor elkaar kreeg was dat ik de antwoorden kan opsplitsen in dirty strings die nog verder opgeschoond moeten worden.
+
+Ik moest dus verder gaan met het schrijven van nieuwe functies, maar merkte dat de chain die ik tot nu had geschreven heel erg leek op de chain voor de talenkolom. Het lijkt me dus handiger om individuële chains te schrijven die algemeen in te zetten zijn, zodat ik met deze chains andere kolommen uit de survey data op kan frissen ook.
+
+Tijdens het implementeren van de al bestaande functies besefte ik me ook dat de term "modules", die worden gebruikt om functions te "composeren" (het samenvoegen van functies om functionaliteiten uit te breiden), helemaal verkeerd had. Ik kende de structuur ook nog niet voor het vak, zoals ik heirboven heb uitgelicht, dus ga ik de code omzetten in compositions of function pipes die data door meerdere functies heen sturen.
+
+### Modules refactoren
+
+Ik ben dus aan de slag gegaan met het refactoren van mijn modules. Het is een hele uitdaging om uit te vogelen hoe ik een structuur opzet die de kolommen zo prepareert dat ik daarna functies erop los kan laten. Het is wel erg interessant om te zien hoe ik niet rekening hield met de mogelijkheid om ook andere kolommen te verwerken met mijn eigen huidige code-structuur.
+
+Wat ik voor nu dus wil maken voor alle kolommen is een pipe die:
+
+1. De juiste kolom kiesbaar stelt voor de dataset
+2. De rijen uit de kolom split op bepaalde karakters
+3. De strings waar ik niets aan heb wegfilterd uit de gesplitte string.
+
