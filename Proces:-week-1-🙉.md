@@ -73,7 +73,6 @@ Voordat ik over morgen begin, wil ik nog even tussendoor zeggen dat ik in de avo
 - Schrijven over de Functional Patterns die ik gebruik.
 - Huisdier verwerking afmaken.
 
-
 ## 📅 Vrijdag 23 oktober
 
 ### Wat heb ik gedaan
@@ -90,3 +89,25 @@ Ik loop vast bij het vinden van een manier om de data netjes te verwerken. Ik be
 - Een structuur maken voor de huisdieren-data om de ruwe data naartoe te vormen.
 - Proberen dit te verwerken, voor zover ik daar zin in heb in het weekend.
 - Mijn wiki afschrijven voor deze week, met focus op het afronden van de practice-pagina.
+
+## 📅 Weekend week 1
+
+### Wat heb ik gedaan
+
+- Modules flink gerefactord
+- Bestaande code herschreven voor consistentie
+- Diagrammen gemaakt voor de huisdieren-data
+  - Ruwe data
+  - Edge cases
+  - Eindresultaat
+  - Flow
+
+### Waar loop ik vast
+
+Ik heb het idee dat ik flink achter ga lopen met de eindopdracht. Ik wil op maandag van week twee zo snel mogelijk de chains af hebben en de data verwerkt hebben zodat ik door kan gaan met de RDW data.
+
+### Wat ga ik maandag doen
+
+- De huisdieren-data verwerken
+- Debriefing aanscherpen
+- Onderzoek doen naar nieuwe hoofdvraag
