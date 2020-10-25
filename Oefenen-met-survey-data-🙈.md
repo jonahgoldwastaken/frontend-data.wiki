@@ -97,9 +97,15 @@ Dit is gelukt. Ik heb nu netjes twee modules, "objectArray" en "stringArray" met
 Ik heb in een diagram-tool genaamd Diagrams (erg origineel) deze digrammen gemaakt. Dit zal me flink op weg helpen met het schrijven van de code.
 
 ![Diagram met omschrijving data voor verwerking](docs/data.png)
+> Diagram omschrijft wat de ruwe data bevat
 
 ![Diagram met omschrijving edge cases data](docs/edge_cases.png)
+> Diagram omschrijft edge cases
 
 ![Diagram met omschrijving eindresultaat data](docs/eindresultaat.png)
+> Diagram omschrijft hoe de verwerkte data eruit ziet.
 
 ![Diagram met omschrijving flow dataverwerking](docs/flow.png)
+> Diagram omschrijft de workflow van de datavewerking.
+
+### Van diagram naar realiteit
