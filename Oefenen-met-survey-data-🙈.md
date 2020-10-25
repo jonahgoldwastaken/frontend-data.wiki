@@ -88,3 +88,4 @@ Wat ik voor nu dus wil maken voor alle kolommen is een pipe die:
 2. De rijen uit de kolom split op bepaalde karakters
 3. De strings waar ik niets aan heb wegfilterd uit de gesplitte string.
 
+Dit is gelukt. Ik heb nu netjes twee modules, "objectArray" en "stringArray" met daarin respectievelijk function compositions voor arrays met objecten en arrays met strings. Ik heb de tuple-code weggehaald, omdat het niet meer pastte in de huidige code-structuur. Ik ga nu een structuur uitwerken waarin de data uiteindelijk verwerkt moet worden, zodat ik weet waar ik naartoe werk.
