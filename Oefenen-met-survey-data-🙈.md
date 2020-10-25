@@ -64,7 +64,9 @@ De antwoorden zijn zo willekeurig, dat het bijna onmogelijk is om een consistent
 - Alleen soort huisdier opgegeven
 - Hoeveelheid van soort huisdier bij verschillende ouders, met het aantal erbij.
 - Geen scheidingstekens tussen huisdieren.
-- Huisdiernamen voor het soort bij sommigen, huisdiernamen achter het soort bij anderen.
+- Huisdiernamen voor het soort.
+- huisdiernamen achter het soort.
+- verschillende scheidingstekens tussen namen, soorten en huisdieren.
 
 Het is dus duidelijk dat ik eerst de type huisdieren uit de strings moet halen, en de aantallen moet kunnen aantonen.
 
