@@ -91,3 +91,15 @@ Wat ik voor nu dus wil maken voor alle kolommen is een pipe die:
 3. De strings waar ik niets aan heb wegfilterd uit de gesplitte string.
 
 Dit is gelukt. Ik heb nu netjes twee modules, "objectArray" en "stringArray" met daarin respectievelijk function compositions voor arrays met objecten en arrays met strings. Ik heb de tuple-code weggehaald, omdat het niet meer pastte in de huidige code-structuur. Ik ga nu een structuur uitwerken waarin de data uiteindelijk verwerkt moet worden, zodat ik weet waar ik naartoe werk.
+
+### Diagrammen
+
+Ik heb in een diagram-tool genaamd Diagrams (erg origineel) deze digrammen gemaakt. Dit zal me flink op weg helpen met het schrijven van de code.
+
+![Diagram met omschrijving data voor verwerking](docs/data.png)
+
+![Diagram met omschrijving edge cases data](docs/edge_cases.png)
+
+![Diagram met omschrijving eindresultaat data](docs/eindresultaat.png)
+
+![Diagram met omschrijving flow dataverwerking](docs/flow.png)
