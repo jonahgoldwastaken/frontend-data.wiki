@@ -16,18 +16,3 @@ De Volkskrant heeft een lijst met 37 datasets over parkeerdata in Nederland van 
 
 - Een product dat de data van het RDW opschoont, organiseert en daarmee dus bruikbaar maakt.
 - Deze wiki, met de voortgang, gebruikte functional patterns, leermomenten, en andere zaken die hierbij passen.
-
-## Onderzoek
-
-Voordat ik de data op kan schonen, moet ik eerst kijken naar welke data beschikbaar is. De data omvat namelijk veel aspecten op het gebied van parkeren, van locaties van parkeerplaatsen tot welke betaalmethode is gebruikt om te betalen voor de parkeerplek. Er is ook veel informatie over de tarieven die worden gehanteerd, en dat lijkt mij zelf erg interessant.
-
-### Onderzoeksvraag
-
-Hoe groot is het verschil in prijstarief voor parkeergelegenheden binnen en buiten de randstad?
-
-### Deelvragen
-
-- Wat zijn de tarieven van alle parkeergelegenheden, per minuut?
-- Zijn de gebruikte betaalmethodes op een manier te categoriseren met andere data, zoals exploitant, locatie en/of minuuttarief?
-- Waar bevinden parkeergelegenheden zich in Nederland?
-- Wanneer zijn de parkeergelegenheden open?
