@@ -94,18 +94,39 @@ Dit is gelukt. Ik heb nu netjes twee modules, "objectArray" en "stringArray" met
 
 ### Diagrammen
 
-Ik heb in een diagram-tool genaamd Diagrams (erg origineel) deze digrammen gemaakt. Dit zal me flink op weg helpen met het schrijven van de code.
+Ik heb in een diagram-tool genaamd Diagrams (erg origineel) deze digrammen gemaakt. Dit zal me flink op weg helpen met het schrijven van de code. De diagrammen tonen de opbouw van de ruwe data, de edge cases, wat het eindresultaat moet worden en de flow die ik ga toepassen. De moet omgevormd worden naar een array waarin voor elke inzending een array met tuples komt. De eerste tuple is wat ik noem een [OccurenceTuple](https://github.com/theonejonahgold/functional-programming/blob/main/src/types/OccurenceTuple.ts): een array met daarin een waarde die voorkomt in een andere array op index 0, en de hoeveelheid voorvallen op index 1. De tweede tuple is een [PetTuple](https://github.com/theonejonahgold/functional-programming/blob/3885ba90e28db4b738daeea7e40675dc5dc3377a/src/types/PetData.ts#L4): een array met daarin een huisdiersoort en de naam van het huisdier op index 0 en 1 respectievelijk. Ik kies voor tuples, omdat alle waardes die ik hier verwerkt bruikbaar moeten zijn voor data-visualisaties. Object keys gebruiken kan, maar ziet er over het algemeen minder netjes uit. De arrays kan je veel netter destructuren als je ze ophaalt:
 
-![Diagram met omschrijving data voor verwerking](docs/data.png)
-> Diagram omschrijft wat de ruwe data bevat
+```js
+const pet = ['hond', 'boris']
 
-![Diagram met omschrijving edge cases data](docs/edge_cases.png)
-> Diagram omschrijft edge cases
+parsePet(pet)
 
-![Diagram met omschrijving eindresultaat data](docs/eindresultaat.png)
-> Diagram omschrijft hoe de verwerkte data eruit ziet.
+function parsePet([species, name]) {
+  document.querySelector('[data-pet]').innerText = `${species}: ${name}`
+}
+```
 
-![Diagram met omschrijving flow dataverwerking](docs/flow.png)
-> Diagram omschrijft de workflow van de datavewerking.
+![Versie 1 van diagrammen die de ruwe data, edge cases, eindresultaat en flow bevatten](docs/pet_diagram_v1.png)
+
+Ik weet trouwens dat tuple tegenwoordig de betekenis "readonly array with fixed length" en de arrays die ik gebruik niet readonly zijn. Het komt echter wel in de buurt, en aangezien de Tuple primitive type nog [in proposal](https://github.com/tc39/proposal-record-tuple) is, moeten we nog even wachten op "echte" tuples.
 
 ### Van diagram naar realiteit
+
+Het was een onwijze uitdaging om dit te implementeren. De grootste roadblock was het schrijven van de [reducer](https://github.com/theonejonahgold/functional-programming/blob/main/src/helpers/pets.ts#L91). Ik kwam er namelijk al snel achter dat de manier waarop ik de logica wilde schrijven niet werkt met de manier waarop Ramda, de library die ik gebruik, zijn reducer [toepast](http://ramdajs.com/docs/#reduce). Ik krijg van Ramda alleen de accumulator en current value mee; de index en de array worden achterwege gelaten. Het heeft wel geresulteerd in hele schone code, want ik moest erg creatief zijn met mijn implementatie. Ik heb de flow diagram hierop geüpdate met een reducer implementatie die alles op zou moeten vangen. De reducer haalt de huidige waarde door vier stappen, die pas runnen wanneer de waarde verwerkt kan worden in 1 van die stappen:
+
+1. Verwerk getal als huidige waarde een getal is
+2. Verwerk huisdiersoort in meervoud als waarde voorkomt in de hard-coded lijst met huisdiersoorten in meervoud.
+3. Verwerk huisdiersoort in enkelvoud als waarde voorkomt in de hard-coded lijst met huisdiersoorten in enkelvoud.
+4. Verwerk huisdiernaam als alledrie de tests hierboven onwaar zijn.
+
+![Versie 2 van diagrammen die de ruwe data, edge cases, eindresultaat en flow bevatten](docs/pet_diagram_v2.png)
+
+Hierop kon ik een flink stuk voordborduren. De logica had ik vrij snel geschreven, alleen zat er een hele nare bug in waardoor ik per reduce de resultaten van het huidige antwoord + alle navolgende antwoorden op 1 plek kreeg. Ik dacht eerst dat dit te maken had met dat ik alles in arrays stop, dus heb ik besloten om de namen en hoeveelheden in een object te stoppen met keys 'amount' en 'names'. De waardes van deze keys blijven wel arrays van tuples. Ik heb deze aanpassing in de uiteindelijke versie van de diagrammen verwerkt, die je aan het einde van dit document vindt.
+
+Nadat ik hier heel lang mee bezig te was geweest, kwam ik er uiteindelijk achter dat het probleem lag bij het direct overnemen van de accumulator. Op een of andere manier maakte ik geen kopie hiervan, en manipuleerde ik de accumulator direct (en veroorzaakte zo side-effects 😱). Hierdoor ging het allemaal op de schop, en heb dat [snel aangepast in deze commit](https://github.com/theonejonahgold/functional-programming/blob/32d5970cb4183699e5189ce7f26c4430fbc8c51b/src/helpers/pets.ts#L111) door de Ramda functie [clone](http://ramdajs.com/docs/#clone) te gebruiken, die dat heel netjes voor mij regelt. Ik dacht dat het met de Ramda reduce function te maken had, dus had ik deze omgezet naar een Array.reduce function met dezelfde logica. Dit bleek uiteindelijk niet nodig, dus heb ik dat na wat ik hieronder vertel weer [teruggezet](https://github.com/theonejonahgold/functional-programming/commit/3885ba90e28db4b738daeea7e40675dc5dc3377a)
+
+De data is verwerkt door de reducer! Ik zag allen nog wat kleine problemen met de uiteindelijke data. Sommige items hadden alleen een aantal, sommige items alleen een soort en sommige items alleen een naam. Deze fouten hebben ik met een [filter](https://github.com/theonejonahgold/functional-programming/blob/32d5970cb4183699e5189ce7f26c4430fbc8c51b/src/helpers/pets.ts#L146) opgelost, die deze data verder nog opschoond. De manier hoe ik met mensen die huisdiersoorten in meervoud hebben ingevuld vond ik niet netjes, en heb het zo gemaakt dat er [geen onderscheid meer is](https://github.com/theonejonahgold/functional-programming/blob/daac25c70630745d0707525bf227d191adf16e8d/src/helpers/pets.ts#L97). Er mistten ook nog wat items in validPets en in de petLookUpTable en heb deze toegevoegd (commit [1](https://github.com/theonejonahgold/functional-programming/commit/98288ffd4bf5b262937b36a8bb777fdb1bf8dbc1) en [2](https://github.com/theonejonahgold/functional-programming/commit/52865097b4c7a759a561d787d6275cedb3d6d1a5)).
+
+![Uiteindelijke diagrammen die de ruwe data, edge cases, eindresultaat en flow bevatten](docs/pet_diagram_final.png)
+
+Overigens heb ik tijdens dit proces talloze functies geschreven en herschreven. Het is echter te veel om op te noemen. Maar wat ik hier vooral heb geleerd is dat je met een goede basislaag aan utilities alles kan omzetten naar je eigen hand. Dit was oprecht een moeilijke uitdaging. Ik heb heel lang lopen peinzen over accumuluator-issue, en weet dus nu: altijd je variabelen klonen, ongeacht of het overbodig is of niet (maar dan met meer mate 🤓).
