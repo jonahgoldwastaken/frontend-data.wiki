@@ -23,6 +23,22 @@ Ik moet nog mijn onderzoeksvraag afronden, en ik heb het gevoel dat ik in tijdsn
 
 ## 📅 Dinsdag 27 oktober
 
+### Wat heb ik vandaag gedaan?
+
+- Thema van de Volkskrant in de debriefing geschreven.
+- Invalshoeken geschreven.
+
+### Waar loop ik vast?
+
+Ik loop vast bij het verzinnen van een leuk onderwerp om te onderzoeken. Ik denk dat ik er met openingstijden en de 24-uurs economie wel ga komen, maar ik moet het onderwerp echt nog verder doorzoeken voordat ik met zekerheid kan zeggen dat dit het 'm wordt.
+
+### Wat ga ik morgen doen?
+
+- Invalshoek verder onderzoeken.
+- Onderzoeksvraag en deelvraag opstellen.
+- Diagrammen maken.
+- Data inladen van RDW die ik soweiso kan gebruiken.
+
 ## 📅 Woensdag 28 oktober
 
 ## 📅 Donderdag 29 oktober
