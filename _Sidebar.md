@@ -2,7 +2,7 @@
 
 ## Opdracht
 
-- [Introductie 🐵](https://github.com/theonejonahgold/functional-programming/wiki/Introductie-🐵)
+- [Home](https://github.com/theonejonahgold/functional-programming/wiki/Home)
 - [Debriefing 🐒](https://github.com/theonejonahgold/functional-programming/wiki/Debriefing-🐒)
 
 ## Dataverwerking
