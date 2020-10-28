@@ -41,4 +41,18 @@ Hoe erg ondersteunen parkeergarages de 24-uurs economie?
 - [Geometriedata over de parkeerplaatsen, laat zien waar ze zich bevinden](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEOMETRIE-GEBIED/nsk3-v9n7)
 - [Adresdata van de gebiedsbeheerders en in-uitgangen van parkeerplaatsen](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-PARKEERADRES/ygq4-hh5q)
 
-## Gebruikte kolommen
+## Feedback 28 oktober
+
+Op 28 oktober heb ik feedback gekregen van een van mijn klasgenoten. Deze feedback een extra dataset die ik eventueel mee zou kunnen nemen. Ik ga deze dataset doorzoeken, en als het me bevalt zet ik hem onderaan de lijst hierboven.
+
+De docenten hebben daarnaast ook een hele hoop algemene feedback gegeven. De punten de ze geven zijn niet allemaal toepasbaar voor mij, maar dit zijn de feedback punten die ik zeker meeneem in mijn proces:
+
+- Duidelijk maken wat de variabelen zijn die ik ga gebruiken per deelvraag.
+- Data dat nog ontbreekt ook duidelijk aangeven.
+- Maak assumpties (aannames).
+- Leg de data uit die we gebruiken.
+- Zet nog meer links in de README naar de wiki.
+- Proces dataverwerking goed laten zien.
+- Brainstorm nog verder uitwerken??? (Dit ga ik terugkoppelen met docent en vul ik later aan of haal ik weg).
+- Stakeholders!!!
+- JSON structuur laten zien -> Ga ik doen met diagrammen.
