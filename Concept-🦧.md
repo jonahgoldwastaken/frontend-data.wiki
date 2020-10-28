@@ -40,3 +40,5 @@ Hoe erg ondersteunen parkeergarages de 24-uurs economie?
 - [Data die de gebiedsbeheerder-codes koppelt aan de naam van de gebiedsbeheerer](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEBIEDSBEHEERDER/2uc2-nnv3)
 - [Geometriedata over de parkeerplaatsen, laat zien waar ze zich bevinden](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEOMETRIE-GEBIED/nsk3-v9n7)
 - [Adresdata van de gebiedsbeheerders en in-uitgangen van parkeerplaatsen](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-PARKEERADRES/ygq4-hh5q)
+
+## Gebruikte kolommen
