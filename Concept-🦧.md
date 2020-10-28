@@ -10,7 +10,7 @@ Deze dataset kan goed gekoppeld worden met andere datasets als: betaalmethodes, 
 
 Ik denk dat het erg interessant is om op die tarieven in te gaan, maar er is ook interessante data over openingstijden te vinden. Misschien dat ik daar ook wat over kan vinden.
 
-### Mogelijke invalshoeken
+## Mogelijke invalshoeken
 
 - Populariteit parkeerplekken m.b.t. tariefprijs en capaciteit.
 - Rol oplaadpunten in tariefprijs.
@@ -22,10 +22,21 @@ Ik denk dat het erg interessant is om op die tarieven in te gaan, maar er is ook
 
 Hoe erg ondersteunen parkeergarages de 24-uurs economie?
 
-### Deelvragen
+### Onderzoeksvragen
 
 - Hoeveel parkeergarages zijn 24 uur open?
 - Wat is de gemiddelde sluitingstijd van de parkeergarages?
 - Veranderen parkeergarages hun prijzen 's nachts, en hoe?
 - Bij hoeveel parkeergarages kan je 24 uur per dag uitrijden?
 - Waar zitten de meeste garages die 24 uur toegankelijk zijn?
+
+## Gebruikte datasets
+
+- [Data laat zien of de uitgangen van de parkeergarages 24 uur toegankelijk zijn.](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-PARKING-OPEN/figd-gux7)
+- [Data die laat zien vanaf en tot welk uur de parkeergarage inrijdbaar is op welke dagen.](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-PARKING-TOEGANG/edv8-qiyg)
+- [Data die laat zien van hoe laat tot hoe laat de parkeergarages open zijn.](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-PARKING-TOEGANG/edv8-qiyg)
+- [Data die alle delen van een tarief per gebiedsbeheerder tonen.](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-TARIEFDEEL/534e-5vdg)
+- [Data die de gebieden een naam geeft](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEBIED/adw6-9hsg)
+- [Data die de gebiedsbeheerder-codes koppelt aan de naam van de gebiedsbeheerer](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEBIEDSBEHEERDER/2uc2-nnv3)
+- [Geometriedata over de parkeerplaatsen, laat zien waar ze zich bevinden](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEOMETRIE-GEBIED/nsk3-v9n7)
+- [Adresdata van de gebiedsbeheerders en in-uitgangen van parkeerplaatsen](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-PARKEERADRES/ygq4-hh5q)
