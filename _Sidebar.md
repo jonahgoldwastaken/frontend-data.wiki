@@ -11,10 +11,10 @@
 
 ## Proces logboek
 
-- [Proces: week 1 🙉](https://github.com/theonejonahgold/functional-programming/wiki/Proces:-week-1-🙉)
-- [Proces: week 2 🙉](https://github.com/theonejonahgold/functional-programming/wiki/Proces:-week-2-🙊)
+- [Week 1 🙉](https://github.com/theonejonahgold/functional-programming/wiki/week-1-🙉)
+- [Week 2 🙉](https://github.com/theonejonahgold/functional-programming/wiki/week-2-🙊)
 
-***
+---
 
 ## Work in progress
 

@@ -1,4 +1,4 @@
-# Proces log week 1
+# Proces logboek week 1
 
 ## 📅 Maandag 19 oktober
 
