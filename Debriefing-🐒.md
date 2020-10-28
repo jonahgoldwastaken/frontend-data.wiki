@@ -6,7 +6,12 @@ De Volkskrant heeft ons gevraagd een dataset van het RDW over parkeerdata door t
 
 ## Opdrachtgever
 
-De opdrachtgever is _De_ Volkskrant. De Volkskrant is een van de grootste kranten in Nederland. Met ruim 300.000 lezers, waarvan ongeveer 200.000 fysiek de krant op de deurmat krijgen, hebben ze een erg groot publiek. Ze noemen zichzelf een objectieve krant, en hebben sinds het begin van de coronacrisis een grote toename aan bezoekers aan hun website gezien. Die 300.000 lezers waren namelijk een half jaar geleden nog 250.000.
+De opdrachtgever is _de_ Volkskrant. De Volkskrant is een van de grootste kranten in Nederland. Met ruim 300.000 lezers, waarvan ongeveer 200.000 fysiek de krant op de deurmat krijgen, hebben ze een erg groot publiek. Ze noemen zichzelf een objectieve krant, en hebben sinds het begin van de coronacrisis een grote toename aan bezoekers aan hun website gezien. Die 300.000 lezers waren namelijk een half jaar geleden nog 250.000.
+
+## Stakeholders
+
+- Het data-team, de journalisten en de lezers van [de Volkskrant](https://www.volkskrant.nl).
+- De docenten van het [Tech-Track](https://github.com/cmda-tt).
 
 ## Opdracht
 
