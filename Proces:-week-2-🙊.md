@@ -9,7 +9,7 @@
 - Wiki bijgewerkt:
   - Proces van huisdierdata verwerken gelogd.
   - Pagina's herordend
-  
+
 ### Waar loop ik vast?
 
 Ik moet nog mijn onderzoeksvraag afronden, en ik heb het gevoel dat ik in tijdsnood ga komen.
@@ -37,12 +37,10 @@ Ik loop vast bij het verzinnen van een leuk onderwerp om te onderzoeken. Ik denk
 - Invalshoek verder onderzoeken.
 - Onderzoeksvraag en deelvraag opstellen.
 - Diagrammen maken.
-- Data inladen van RDW die ik soweiso kan gebruiken.
+- Data inladen van RDW die ik sowieso kan gebruiken.
 
 ## 📅 Woensdag 28 oktober
 
 ## 📅 Donderdag 29 oktober
 
 ## 📅 Vrijdag 30 oktober
-
-

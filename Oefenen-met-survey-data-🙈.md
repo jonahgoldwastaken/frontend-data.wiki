@@ -1,12 +1,12 @@
 # Oefenen met survey data
 
-Voor het introductie-vak Datavisualisatie heeft de gehele cluster een enquête ingevuld met veel verschillende vragen. Deze vragen bieden allemaal verschillende antwooren, en daarbij dus veel mogelijkheden om mee te oefenen voor data-verwerking en Functional Programming.
+Voor het introductie-vak Datavisualisatie heeft de gehele cluster een enquête ingevuld met veel verschillende vragen. Deze vragen bieden allemaal verschillende antwoorden, en daarbij dus veel mogelijkheden om mee te oefenen voor data-verwerking en Functional Programming.
 
 De dataset bevat vragen als lievelingskleur, hoeveelheid ooms en tantes, huisdieren, stress-niveau, favoriete film, lievelingsdrug en gesproken talen
 
 ## Voordat ik begin met de oefening
 
-Voordat ik startte met de oefning dinsdag, heb ik eerst alle CSV data, zoals dat heet, omgevormd naar een JSON bestand. Ik was al bekend met het verwerken van CSV data, en heb hiervoor mijn eigen [parser](https://github.com/theonejonahgold/csv-parser) geschreven om dit snel om te kunnen zetten. CSV staat trouwens voor **C**omma-**S**eparated **V**alues. Het is een bestandstype waarin de data in een tabel staat, waarvan de kolommen worden gescheiden met een komma, of punt-komma wat in dit geval zo is.
+Voordat ik startte met de oefening dinsdag, heb ik eerst alle CSV data, zoals dat heet, omgevormd naar een JSON bestand. Ik was al bekend met het verwerken van CSV data, en heb hiervoor mijn eigen [parser](https://github.com/theonejonahgold/csv-parser) geschreven om dit snel om te kunnen zetten. CSV staat trouwens voor **C**omma-**S**eparated **V**alues. Het is een bestandstype waarin de data in een tabel staat, waarvan de kolommen worden gescheiden met een komma, of punt-komma wat in dit geval zo is.
 
 Nu ik dit voor elkaar heb gekregen, kunnen we aan de slag.
 
@@ -16,14 +16,14 @@ Het doel van deze oefening is voor mij om een set aan functies te hebben geschre
 
 ## Oefenen met talen
 
-Uit deze enorme grabbelbak aan vragen trek ik dus de vraag gesproken talen. Dit vind ik een goed beginpunt omdat het mijn Functional-Programming skills weer wat opfrist. Die kliekjes staan al een tijdje in de vriezer, en moeten even opgewarmd worden.
+Uit deze enorme grabbelton aan vragen trek ik dus de vraag gesproken talen. Dit vind ik een goed beginpunt omdat het mijn Functional-Programming skills weer wat opfrist. Die kliekjes staan al een tijdje in de vriezer, en moeten even opgewarmd worden.
 
 De code schrijven gaat mij eigenlijk wel makkelijker af dan ik had gedacht. Ik heb de code [in een middag geschreven](https://github.com/theonejonahgold/functional-programming/commit/dd4c97497d0c3ad7ca7a9026f1220398f2e9e405), en hiermee al veel stappen bereikt. De stappen zijn namelijk:
 
 1. Kies alleen de gesproken talen uit alle data-objecten, zodat ik een array krijg met alle antwoorden op alleen die vraag.
-2. Aangezien de antwoorden alleen strings zijn, en niet strings met individuële talen, splits ik deze strings op bepaalde waardes waarop mijn mede-studenten en ik onze gesproken talen in ons antwoord hebben opgedeeld door middel van een RegEx die kijkt naar puntkomma, komma, punt en spaties (\s). Ik ben achter deze waardes gekomen door stapsgewijs de code uit te voeren totdat ik alle talen netjes per persoon in een array heb.
+2. Aangezien de antwoorden alleen strings zijn, en niet strings met individuele talen, splits ik deze strings op bepaalde waardes waarop mijn mede-studenten en ik onze gesproken talen in ons antwoord hebben opgedeeld door middel van een RegEx die kijkt naar puntkomma, komma, punt en spaties (\s). Ik ben achter deze waardes gekomen door stapsgewijs de code uit te voeren totdat ik alle talen netjes per persoon in een array heb.
 3. Tijdens de test voor de functie hiervoor kwam ik erachter dat sommige mensen talen afgekort hebben ingevuld, die verander ik naar de volle variant met deze functie, die de ingevulde talen pakt, kijkt of de property met dezelfde naam een waarde heeft, en die dan terugstuurt. De test wordt gedaan op een variabele genaamd shortenedValues, die ik helaas heb moeten hardcoden aangezien 1 iemand "Engels" als "ENG" heeft geschreven, wat niet de standaard ("EN") is. Daarnaast zijn alle packages die ik hiervoor heb onderzocht in het Engels, en dit is allemaal in het Nederlands.
-4. Ik kijk met deze functie of de taal wel echt eeen valide taal is. Ik kijk of de string geen lege string of een nummer is (want mensen dachten soms dat "2" ook een taal is) en daarna of de waarde van de string terugkomt in mijn hardcoded "validValues" array. Ik heb de filtering in een losse functie gezet, maar heb deze [later](https://github.com/theonejonahgold/functional-programming/commit/381e410ac5a1975fbf447df778d53f2e3212a72c) weer terug in de hoofdfunctie zelf gezet. Ik heb bij die commit ook tevens documentatie voor alle functies toegevoegd met [TSDoc](https://github.com/microsoft/tsdoc), de TypeScript variant van [JSDoc](https://jsdoc.app/about-getting-started.html). Dit zijn allebei documentatie-standaarden die werken op basis van comments. [Nog later](https://github.com/theonejonahgold/functional-programming/commit/4dada7aa2625cca499bf0cc71abc31cf087687f5) heb ik nog wat extra talen uit validValues weggehaald.
+4. Ik kijk met deze functie of de taal wel echt een valide taal is. Ik kijk of de string geen lege string of een nummer is (want mensen dachten soms dat "2" ook een taal is) en daarna of de waarde van de string terugkomt in mijn hardcoded "validValues" array. Ik heb de filtering in een losse functie gezet, maar heb deze [later](https://github.com/theonejonahgold/functional-programming/commit/381e410ac5a1975fbf447df778d53f2e3212a72c) weer terug in de hoofdfunctie zelf gezet. Ik heb bij die commit ook tevens documentatie voor alle functies toegevoegd met [TSDoc](https://github.com/microsoft/tsdoc), de TypeScript variant van [JSDoc](https://jsdoc.app/about-getting-started.html). Dit zijn allebei documentatie-standaarden die werken op basis van comments. [Nog later](https://github.com/theonejonahgold/functional-programming/commit/4dada7aa2625cca499bf0cc71abc31cf087687f5) heb ik nog wat extra talen uit validValues weggehaald.
 5. Hierna geef ik de talen een hoofdletter, is wel zo netjes natuurlijk.
 6. In [deze](https://github.com/theonejonahgold/functional-programming/commit/c2bda68bd7cb2854dd2c2157dced86fa7886e605) commit voeg ik een functie toe die de talen op alfabetische volgorde sorteert, zodat de antwoorden nog netter worden weergegeven.
 
@@ -47,7 +47,7 @@ Hierin heb ik de functies neergezet die los van hun functie om de talen te verwe
 
 ### [Helpers](https://github.com/theonejonahgold/functional-programming/tree/main/src/helpers)
 
-Hier heb ik de spullen die nodig zijn voor specifieke use cases neergezet, denk aan de "validValues" array of het object "shortenedLanguages", die heb ik dan ook verwerkt in twee van de utility functions, en alvast deze twee waardes in verwerkt zodat ik dat niet handmatig hoef te doen. Een *helping* hand if you will.
+Hier heb ik de spullen die nodig zijn voor specifieke use cases neergezet, denk aan de "validValues" array of het object "shortenedLanguages", die heb ik dan ook verwerkt in twee van de utility functions, en alvast deze twee waardes in verwerkt zodat ik dat niet handmatig hoef te doen. Een _helping_ hand if you will.
 
 ### [Modules](https://github.com/theonejonahgold/functional-programming/tree/main/src/modules)
 
@@ -64,8 +64,8 @@ De antwoorden zijn zo willekeurig, dat het bijna onmogelijk is om een consistent
 - Alleen soort huisdier opgegeven
 - Hoeveelheid van soort huisdier bij verschillende ouders, met het aantal erbij.
 - Geen scheidingstekens tussen huisdieren.
-- Huisdiernamen voor het soort.
-- huisdiernamen achter het soort.
+- Huisdier-namen voor het soort.
+- huisdier-namen achter het soort.
 - verschillende scheidingstekens tussen namen, soorten en huisdieren.
 
 Het is dus duidelijk dat ik eerst de type huisdieren uit de strings moet halen, en de aantallen moet kunnen aantonen.
@@ -76,7 +76,7 @@ Ik schrijf dit proces pas achteraf, dus heb veel tijd lopen verdoen met het uitv
 
 Allereerst probeerde ik de functions die ik al had geschreven toe te passen op de data. Ik wilde kijken hoe ver ik zou komen. Deze tactiek was van korte duur, want het enige wat ik voor elkaar kreeg was dat ik de antwoorden kan opsplitsen in dirty strings die nog verder opgeschoond moeten worden. Ik kon nog net tuples maken met de soorten en aantallen per antwoord, maar dat was dan ook met soorten die niet opgeschoond waren, en grotendeels dus niet klopten.
 
-Ik moest dus verder gaan met het schrijven van nieuwe functies, maar merkte dat de chain die ik tot nu had geschreven heel erg leek op de chain voor de talenkolom. Het lijkt me dus handiger om individuële chains te schrijven die algemeen in te zetten zijn, zodat ik met deze chains andere kolommen uit de survey data op kan frissen ook.
+Ik moest dus verder gaan met het schrijven van nieuwe functies, maar merkte dat de chain die ik tot nu had geschreven heel erg leek op de chain voor de talenkolom. Het lijkt me dus handiger om individuele chains te schrijven die algemeen in te zetten zijn, zodat ik met deze chains andere kolommen uit de survey data op kan frissen ook.
 
 Tijdens het implementeren van de al bestaande functies besefte ik me ook dat de term "modules", die worden gebruikt om functions te "composeren" (het samenvoegen van functies om functionaliteiten uit te breiden), helemaal verkeerd had. Ik kende de structuur ook nog niet voor het vak, zoals ik heirboven heb uitgelicht, dus ga ik de code omzetten in compositions of function pipes die data door meerdere functies heen sturen.
 
@@ -88,21 +88,21 @@ Wat ik voor nu dus wil maken voor alle kolommen is een pipe die:
 
 1. De juiste kolom kiesbaar stelt voor de dataset
 2. De rijen uit de kolom split op bepaalde karakters
-3. De strings waar ik niets aan heb wegfilterd uit de gesplitte string.
+3. De strings waar ik niets aan heb weggefilterd uit de gesplitte string.
 
-Dit is gelukt. Ik heb nu netjes twee modules, "objectArray" en "stringArray" met daarin respectievelijk function compositions voor arrays met objecten en arrays met strings. Ik heb de tuple-code weggehaald, omdat het niet meer pastte in de huidige code-structuur. Ik ga nu een structuur uitwerken waarin de data uiteindelijk verwerkt moet worden, zodat ik weet waar ik naartoe werk.
+Dit is gelukt. Ik heb nu netjes twee modules, "objectArray" en "stringArray" met daarin respectievelijk function compositions voor arrays met objecten en arrays met strings. Ik heb de tuple-code weggehaald, omdat het niet meer paste in de huidige code-structuur. Ik ga nu een structuur uitwerken waarin de data uiteindelijk verwerkt moet worden, zodat ik weet waar ik naartoe werk.
 
 ### Diagrammen
 
-Ik heb in een diagram-tool genaamd Diagrams (erg origineel) deze digrammen gemaakt. Dit zal me flink op weg helpen met het schrijven van de code. De diagrammen tonen de opbouw van de ruwe data, de edge cases, wat het eindresultaat moet worden en de flow die ik ga toepassen. De moet omgevormd worden naar een array waarin voor elke inzending een array met tuples komt. De eerste tuple is wat ik noem een [OccurenceTuple](https://github.com/theonejonahgold/functional-programming/blob/main/src/types/OccurenceTuple.ts): een array met daarin een waarde die voorkomt in een andere array op index 0, en de hoeveelheid voorvallen op index 1. De tweede tuple is een [PetTuple](https://github.com/theonejonahgold/functional-programming/blob/3885ba90e28db4b738daeea7e40675dc5dc3377a/src/types/PetData.ts#L4): een array met daarin een huisdiersoort en de naam van het huisdier op index 0 en 1 respectievelijk. Ik kies voor tuples, omdat alle waardes die ik hier verwerkt bruikbaar moeten zijn voor data-visualisaties. Object keys gebruiken kan, maar ziet er over het algemeen minder netjes uit. De arrays kan je veel netter destructuren als je ze ophaalt:
+Ik heb in een diagram-tool genaamd Diagrams (erg origineel) deze diagrammen gemaakt. Dit zal me flink op weg helpen met het schrijven van de code. De diagrammen tonen de opbouw van de ruwe data, de edge cases, wat het eindresultaat moet worden en de flow die ik ga toepassen. De moet omgevormd worden naar een array waarin voor elke inzending een array met tuples komt. De eerste tuple is wat ik noem een [OccurenceTuple](https://github.com/theonejonahgold/functional-programming/blob/main/src/types/OccurenceTuple.ts): een array met daarin een waarde die voorkomt in een andere array op index 0, en de hoeveelheid voorvallen op index 1. De tweede tuple is een [PetTuple](https://github.com/theonejonahgold/functional-programming/blob/3885ba90e28db4b738daeea7e40675dc5dc3377a/src/types/PetData.ts#L4): een array met daarin een huisdiersoort en de naam van het huisdier op index 0 en 1 respectievelijk. Ik kies voor tuples, omdat alle waardes die ik hier verwerkt bruikbaar moeten zijn voor data-visualisaties. Object keys gebruiken kan, maar ziet er over het algemeen minder netjes uit. De arrays kan je veel netter destructuren als je ze ophaalt:
 
 ```js
-const pet = ['hond', 'boris']
+const pet = ["hond", "boris"];
 
-parsePet(pet)
+parsePet(pet);
 
 function parsePet([species, name]) {
-  document.querySelector('[data-pet]').innerText = `${species}: ${name}`
+  document.querySelector("[data-pet]").innerText = `${species}: ${name}`;
 }
 ```
 
@@ -117,15 +117,15 @@ Het was een onwijze uitdaging om dit te implementeren. De grootste roadblock was
 1. Verwerk getal als huidige waarde een getal is
 2. Verwerk huisdiersoort in meervoud als waarde voorkomt in de hard-coded lijst met huisdiersoorten in meervoud.
 3. Verwerk huisdiersoort in enkelvoud als waarde voorkomt in de hard-coded lijst met huisdiersoorten in enkelvoud.
-4. Verwerk huisdiernaam als alledrie de tests hierboven onwaar zijn.
+4. Verwerk huisdier-naam als alledrie de tests hierboven onwaar zijn.
 
 ![Versie 2 van diagrammen die de ruwe data, edge cases, eindresultaat en flow bevatten](docs/pet_diagram_v2.png)
 
-Hierop kon ik een flink stuk voordborduren. De logica had ik vrij snel geschreven, alleen zat er een hele nare bug in waardoor ik per reduce de resultaten van het huidige antwoord + alle navolgende antwoorden op 1 plek kreeg. Ik dacht eerst dat dit te maken had met dat ik alles in arrays stop, dus heb ik besloten om de namen en hoeveelheden in een object te stoppen met keys 'amount' en 'names'. De waardes van deze keys blijven wel arrays van tuples. Ik heb deze aanpassing in de uiteindelijke versie van de diagrammen verwerkt, die je aan het einde van dit document vindt.
+Hierop kon ik een flink stuk voortborduren. De logica had ik vrij snel geschreven, alleen zat er een hele nare bug in waardoor ik per reduce de resultaten van het huidige antwoord + alle navolgende antwoorden op 1 plek kreeg. Ik dacht eerst dat dit te maken had met dat ik alles in arrays stop, dus heb ik besloten om de namen en hoeveelheden in een object te stoppen met keys 'amount' en 'names'. De waardes van deze keys blijven wel arrays van tuples. Ik heb deze aanpassing in de uiteindelijke versie van de diagrammen verwerkt, die je aan het einde van dit document vindt.
 
 Nadat ik hier heel lang mee bezig te was geweest, kwam ik er uiteindelijk achter dat het probleem lag bij het direct overnemen van de accumulator. Op een of andere manier maakte ik geen kopie hiervan, en manipuleerde ik de accumulator direct (en veroorzaakte zo side-effects 😱). Hierdoor ging het allemaal op de schop, en heb dat [snel aangepast in deze commit](https://github.com/theonejonahgold/functional-programming/blob/32d5970cb4183699e5189ce7f26c4430fbc8c51b/src/helpers/pets.ts#L111) door de Ramda functie [clone](http://ramdajs.com/docs/#clone) te gebruiken, die dat heel netjes voor mij regelt. Ik dacht dat het met de Ramda reduce function te maken had, dus had ik deze omgezet naar een Array.reduce function met dezelfde logica. Dit bleek uiteindelijk niet nodig, dus heb ik dat na wat ik hieronder vertel weer [teruggezet](https://github.com/theonejonahgold/functional-programming/commit/3885ba90e28db4b738daeea7e40675dc5dc3377a)
 
-De data is verwerkt door de reducer! Ik zag allen nog wat kleine problemen met de uiteindelijke data. Sommige items hadden alleen een aantal, sommige items alleen een soort en sommige items alleen een naam. Deze fouten hebben ik met een [filter](https://github.com/theonejonahgold/functional-programming/blob/32d5970cb4183699e5189ce7f26c4430fbc8c51b/src/helpers/pets.ts#L146) opgelost, die deze data verder nog opschoond. De manier hoe ik met mensen die huisdiersoorten in meervoud hebben ingevuld vond ik niet netjes, en heb het zo gemaakt dat er [geen onderscheid meer is](https://github.com/theonejonahgold/functional-programming/blob/daac25c70630745d0707525bf227d191adf16e8d/src/helpers/pets.ts#L97). Er mistten ook nog wat items in validPets en in de petLookUpTable en heb deze toegevoegd (commit [1](https://github.com/theonejonahgold/functional-programming/commit/98288ffd4bf5b262937b36a8bb777fdb1bf8dbc1) en [2](https://github.com/theonejonahgold/functional-programming/commit/52865097b4c7a759a561d787d6275cedb3d6d1a5)).
+De data is verwerkt door de reducer! Ik zag allen nog wat kleine problemen met de uiteindelijke data. Sommige items hadden alleen een aantal, sommige items alleen een soort en sommige items alleen een naam. Deze fouten hebben ik met een [filter](https://github.com/theonejonahgold/functional-programming/blob/32d5970cb4183699e5189ce7f26c4430fbc8c51b/src/helpers/pets.ts#L146) opgelost, die deze data verder nog opschoont. De manier hoe ik met mensen die huisdiersoorten in meervoud hebben ingevuld vond ik niet netjes, en heb het zo gemaakt dat er [geen onderscheid meer is](https://github.com/theonejonahgold/functional-programming/blob/daac25c70630745d0707525bf227d191adf16e8d/src/helpers/pets.ts#L97). Er mistten ook nog wat items in validPets en in de petLookUpTable en heb deze toegevoegd (commit [1](https://github.com/theonejonahgold/functional-programming/commit/98288ffd4bf5b262937b36a8bb777fdb1bf8dbc1) en [2](https://github.com/theonejonahgold/functional-programming/commit/52865097b4c7a759a561d787d6275cedb3d6d1a5)).
 
 ![Uiteindelijke diagrammen die de ruwe data, edge cases, eindresultaat en flow bevatten](docs/pet_diagram_final.png)
 
