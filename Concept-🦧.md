@@ -24,22 +24,22 @@ Hoe erg ondersteunen parkeergarages de 24-uurs economie in Amsterdam?
 
 ### Onderzoeksvragen
 
-- Hoeveel parkeergarages zijn 24 uur open?
+- Bij hoeveel parkeergarages kan je 24 uur inrijden?
 - Wat is de gemiddelde sluitingstijd van de parkeergarages?
-- Veranderen parkeergarages hun prijzen 's nachts, en hoe?
+- Veranderen gebiedsbeheerders hun prijzen voor 24-uurs garages?
 - Bij hoeveel parkeergarages kan je 24 uur per dag uitrijden?
+  - Sinds wanneer kan je dit?
 - Waar zitten de meeste garages die 24 uur toegankelijk zijn?
 
 ## Gebruikte datasets
 
 - [Data laat zien of de uitgangen van de parkeergarages 24 uur toegankelijk zijn.](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-PARKING-OPEN/figd-gux7)
 - [Data die laat zien vanaf en tot welk uur de parkeergarage inrijdbaar is op welke dagen.](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-PARKING-TOEGANG/edv8-qiyg)
-- [Data die laat zien van hoe laat tot hoe laat de parkeergarages open zijn.](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-PARKING-TOEGANG/edv8-qiyg)
 - [Data die alle delen van een tarief per gebiedsbeheerder tonen.](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-TARIEFDEEL/534e-5vdg)
 - [Data die de gebieden een naam geeft](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEBIED/adw6-9hsg)
 - [Data die de gebiedsbeheerder-codes koppelt aan de naam van de gebiedsbeheerer](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEBIEDSBEHEERDER/2uc2-nnv3)
 - [Geometriedata over de parkeerplaatsen, laat zien waar ze zich bevinden](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEOMETRIE-GEBIED/nsk3-v9n7)
-- [Adresdata van de gebiedsbeheerders en in-uitgangen van parkeerplaatsen](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-PARKEERADRES/ygq4-hh5q)
+- [Data die het doel van het parkeergebied uitlicht](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEBRUIKSDOEL/qidm-7mkf)
 
 Wat ik eigenlijk nog wilde onderzoeken is waar de meeste faciliteiten in de stad liggen die profiteren van parkeergarages met 24 uur toegang en/of uitrijd-mogelijkheid. Dit kon ik niet zo een-twee in een formaat vinden die ik kan combineren met mijn huidige dataset.
 
@@ -49,7 +49,7 @@ Op 28 oktober heb ik feedback gekregen van een van mijn klasgenoten. Deze feedba
 
 De docenten hebben daarnaast ook een hele hoop algemene feedback gegeven. De punten de ze geven zijn niet allemaal toepasbaar voor mij, maar dit zijn de feedback punten die ik zeker meeneem in mijn proces:
 
-- [ ] Duidelijk maken wat de variabelen zijn die ik ga gebruiken per deelvraag.
+- [x] Duidelijk maken wat de variabelen zijn die ik ga gebruiken per deelvraag.
 - [x] Data dat nog ontbreekt ook duidelijk aangeven.
 - [x] Maak aannames op basis van de onderzoeksvragen.
 - [ ] Leg de data uit die ik gebruik.
@@ -69,8 +69,69 @@ De docenten hebben daarnaast ook een hele hoop algemene feedback gegeven. De pun
 
 ## Gebruikte variabelen
 
-**Hoeveel parkeergarages zijn 24 uur open?**:
+### Voor alle data die AreaId bevat
 
-- ExitPossibleAllDay van de dataset [Parking open](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-PARKING-OPEN/figd-gux7). Getal die 1 is als je 24 uur per dag uit kan rijden, anders 0.
-- AreaId, van dezelfde dataset en [Geometrie-data](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEOMETRIE-GEBIED/nsk3-v9n7), zodat ik deze data kan koppelen aan locaties.
--
+**Van [Gebied](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEBIED/adw6-9hsg)**:
+
+- AreaId. De identifier van een parkeergebied. Wordt gebruikt in veel andere datasets om te vertellen over welk parkeergebied het gaat.
+- AreaDesc. De naam/beschrijving van het parkeergebied.
+- UsageId. De identifier voor het type parkeergebied. Hiermee kan ik opzoeken wat voor soort parkeergebied het is.
+- AreaManagerId. De identifier die verteld wie de beheerder is van het parkeergebied.
+
+**Van [Gebiedsbeheerder](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEBIEDSBEHEERDER/2uc2-nnv3)**:
+
+- AreaManagerId. De identifier voor de gebiedsbeheerder.
+- AreaManagerDesc. De beschrijving oftewel naam van de gebiedsbeheerder.
+
+**Van [Gebruiksdoel](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEBRUIKSDOEL/qidm-7mkf)**:
+
+- UsageId. De identifier die wordt gebruikt om het gebruiksdoel te identificeren.
+- UsageIdDesc. De naam/beschrijving van het gebruiksdoel.
+
+### Bij hoeveel parkeergarages kan je 24 uur inrijden
+
+**Van [Parking toegang](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-PARKING-TOEGANG/edv8-qiyg)**:
+
+- AreaId. Zodat ik de data kan koppelen aan andere datasets die informatie bevatten van dezelfde parkeergarage.
+- Days: Weekdag in hoofdletters.
+- EnterFrom. Tijd die laat zien vanaf welke tijd je kan inrijden voor een bepaalde dag.
+- EnterUntil. Tijd die laat zien tot wanneer je mag inrijden.
+- StartOfPeriod en EndOfPeriod. Deze data (in getalvorm) laten zien wanneer de inrijd-tijden in dezelfde rij van kracht zijn geweest. Hiermee kan ik veranderingen over de tijd heen laten zien.
+
+### Wat is de gemiddelde sluitingstijd van de parkeergarages
+
+**Van [Parking toegang](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-PARKING-TOEGANG/edv8-qiyg)**:
+
+- AreaId. Zodat ik de data kan koppelen aan andere datasets die informatie bevatten van dezelfde parkeergarage.
+- EnterUntil. Tijd die laat zien tot wanneer je mag inrijden.
+- StartOfPeriod en EndOfPeriod. Deze data (in getalvorm) laten zien wanneer de inrijd-tijden in dezelfde rij van kracht zijn geweest. Hiermee kan ik veranderingen over de tijd heen laten zien.
+
+### Veranderen gebiedsbeheerders hun prijzen voor 24-uurs garages
+
+**Van [Tariefdeel](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-TARIEFDEEL/534e-5vdg)**:
+
+- StartDurationFarePart. De minimumtijd voor dit tariefdeel om van kracht te gaan.
+- EndDurationFarePart. De maximumtijd voor dit tariefdeel om van kracht te zijn. Na deze tijd gaat de prijs over naar een volgend tarief.
+- AreaManagerId. De beheerder die de tarieven hanteert. Kan gecombineerd worden met andere datasets om te achterhalen wie de exploitant is.
+- AmountFarePart. De hoeveelheid die men betaald in euro's per stapgrootte.
+- StepSizeFarePart. Nummer in aantal minuten die aangeeft hoeveel tijd verstrijkt totdat het bedrag in AmountFarePart meer wordt betaald.
+
+**Van [Gebiedsbeheerder](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEBIEDSBEHEERDER/2uc2-nnv3)**:
+
+- AreaManagerId. De identifier voor de gebiedsbeheerder.
+- AreaManagerDesc. De beschrijving oftewel naam van de gebiedsbeheerder.
+
+### Bij hoeveel parkeergarages kan je 24 uur per dag uitrijden (en sinds wanneer kan je dit)
+
+**Van [Parking open](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-PARKING-OPEN/figd-gux7)**:
+
+- AreaId. Zodat ik de data kan koppelen aan andere datasets die informatie bevatten van dezelfde parkeergarage.
+- ExitPossibleAllDay. Getal van 0 of 1 die aangeeft of je 24 uur uit kan rijden bij een parkeergarage.
+- StartOfPeriod en EndOfPeriod. Deze data (in getalvorm) laten zien wanneer een situatie (24 uur uitrijden of niet) van kracht is geweest. Hiermee kan ik eventueel jaarlijkse trend aangeven.
+
+## Waar zitten de meeste garages die 24 uur toegankelijk zijn
+
+**Van [Geometrie gebied](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEOMETRIE-GEBIED/nsk3-v9n7)**:
+
+- AreaId. Zodat ik de data kan koppelen aan andere datasets die informatie bevatten van dezelfde parkeergarage.
+- GeoDataAsText. Deze data bevat kaart-omlijningen of kaartpunten. Deze moeten omgezet worden naar datapunten.
