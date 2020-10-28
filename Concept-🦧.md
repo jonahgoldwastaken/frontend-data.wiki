@@ -18,13 +18,14 @@ Ik denk dat het erg interessant is om op die tarieven in te gaan, maar er is ook
 - Hoeveel geld ben je kwijt voor parkeren in het centrumgebied, vergeleken met parkeren in de buurt van de ring?
 - Hoe erg ondersteunen de parkeergarages de 24-uurs economie?
 
-## Onderzoeksvraag
+## Hoofdvraag
 
-Waar ben je het meeste geld kwijt ?
+Hoe erg ondersteunen parkeergarages de 24-uurs economie?
 
 ### Deelvragen
 
-- Wat zijn de tarieven van alle parkeergelegenheden, per minuut?
-- Zijn de gebruikte betaalmethodes op een manier te categoriseren met andere data, zoals exploitant, locatie en/of minuut-tarief?
-- Waar bevinden parkeergelegenheden zich in Nederland?
-- Wanneer zijn de parkeergelegenheden open?
+- Hoeveel parkeergarages zijn 24 uur open?
+- Wat is de gemiddelde sluitingstijd van de parkeergarages?
+- Veranderen parkeergarages hun prijzen 's nachts, en hoe?
+- Bij hoeveel parkeergarages kan je 24 uur per dag uitrijden?
+- Waar zitten de meeste garages die 24 uur toegankelijk zijn?
