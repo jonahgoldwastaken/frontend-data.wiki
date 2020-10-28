@@ -52,12 +52,12 @@ De docenten hebben daarnaast ook een hele hoop algemene feedback gegeven. De pun
 - [x] Duidelijk maken wat de variabelen zijn die ik ga gebruiken per deelvraag.
 - [x] Data dat nog ontbreekt ook duidelijk aangeven.
 - [x] Maak aannames op basis van de onderzoeksvragen.
-- [ ] Leg de data uit die ik gebruik.
-- [ ] Zet nog meer links in de README naar de wiki.
-- [ ] Proces dataverwerking goed laten zien.
+- [x] Leg de data uit die ik gebruik.
+- [x] Zet nog meer links in de README naar de wiki.
+- [x] Stakeholders in de debriefing!!!
 - [ ] Brainstorm nog verder uitwerken??? (Dit ga ik terugkoppelen met docent en vul ik later aan of haal ik weg).
-- [ ] Stakeholders in de debriefing!!!
 - [ ] JSON structuur laten zien -> Ga ik doen met diagrammen.
+- [ ] Proces dataverwerking goed laten zien.
 
 ## Aannames onderzoeksvragen
 
