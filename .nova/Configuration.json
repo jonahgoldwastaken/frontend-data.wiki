@@ -2,5 +2,5 @@
   "editor.default_syntax" : "markdown",
   "taskfinder.package-manager" : "yarn",
   "workspace.color" : 2,
-  "workspace.name" : "FP-WIKI"
+  "workspace.name" : "FP WIKI"
 }
