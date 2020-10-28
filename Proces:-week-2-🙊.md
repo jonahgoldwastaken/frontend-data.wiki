@@ -7,7 +7,7 @@
 - Brainstormsessie gehad over concept voor RDW data.
 - Huisdieren afgemaakt.
 - Wiki bijgewerkt:
-  - Proces van huisdierdata verwerken gelogd.
+  - Proces van huisdier-data verwerken gelogd.
   - Pagina's herordend
 
 ### Waar loop ik vast?
@@ -18,7 +18,7 @@ Ik moet nog mijn onderzoeksvraag afronden, en ik heb het gevoel dat ik in tijdsn
 
 1. Thema van de Volkskrant in debriefing schrijven.
 2. Invalshoeken onderzoeken.
-3. Gekozen onderzoeksvragne vaststellen.
+3. Gekozen onderzoeksvragen vaststellen.
 4. Data diagrammen maken.
 
 ## 📅 Dinsdag 27 oktober
@@ -40,6 +40,19 @@ Ik loop vast bij het verzinnen van een leuk onderwerp om te onderzoeken. Ik denk
 - Data inladen van RDW die ik sowieso kan gebruiken.
 
 ## 📅 Woensdag 28 oktober
+
+### Wat heb ik vandaag gedaan?
+
+- Invalshoeken gebrainstormd
+- Onderzoeksvraag opgesteld
+- Deelvragen gemaakt
+- Lijst gemaakt met datasets die ik toe wil passen
+
+### Waar loop ik vast?
+
+De parkeerdata is gewoon niet interessant. Ik heb geen flauw idee of dit concept leuk uit ga pakken, want ik heb geen inzicht in wat de data mij zal vertellen. Ik heb nog geen code kunnen schrijven om de data in te kunnen laden, omdat we opeens ons volop moesten storten op dit concept waar we voor het weekend nog niks aan hoefden te doen. Dit brengt veel stress met zich mee, wat de komende tijd nog wel zal toenemen als er nog meer onverwachts op ons bord wordt gegooid.
+
+### Wat ga ik morgen doen?
 
 ## 📅 Donderdag 29 oktober
 
