@@ -8,6 +8,7 @@
 ## Dataverwerking
 
 - [Oefenen met survey data 🙈](https://github.com/theonejonahgold/functional-programming/wiki/Oefenen-met-survey-data-🙈)
+- [RDW Data verwerken 🦍](https://github.com/theonejonahgold/functional-programming/wiki/RDW-data-verwerken-🦍)
 
 ## Proces logboek
 
