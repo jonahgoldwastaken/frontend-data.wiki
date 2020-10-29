@@ -36,6 +36,7 @@ Hoe erg ondersteunen parkeergarages de 24-uurs economie in Amsterdam?
 - [Data laat zien of de uitgangen van de parkeergarages 24 uur toegankelijk zijn.](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-PARKING-OPEN/figd-gux7)
 - [Data die laat zien vanaf en tot welk uur de parkeergarage inrijdbaar is op welke dagen.](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-PARKING-TOEGANG/edv8-qiyg)
 - [Data die alle delen van een tarief per gebiedsbeheerder tonen.](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-TARIEFDEEL/534e-5vdg)
+- [Data die die tariefdelen een beschrijving geven](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-TARIEFBEREKENING/nfzq-8g7y)
 - [Data die de gebieden een naam geeft](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEBIED/adw6-9hsg)
 - [Data die de gebiedsbeheerder-codes koppelt aan de naam van de gebiedsbeheerer](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEBIEDSBEHEERDER/2uc2-nnv3)
 - [Geometriedata over de parkeerplaatsen, laat zien waar ze zich bevinden](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEOMETRIE-GEBIED/nsk3-v9n7)
@@ -55,9 +56,9 @@ De docenten hebben daarnaast ook een hele hoop algemene feedback gegeven. De pun
 - [x] Leg de data uit die ik gebruik.
 - [x] Zet nog meer links in de README naar de wiki.
 - [x] Stakeholders in de debriefing!!!
-- [ ] Brainstorm nog verder uitwerken??? (Dit ga ik terugkoppelen met docent en vul ik later aan of haal ik weg).
-- [ ] JSON structuur laten zien -> Ga ik doen met diagrammen.
+- [X] JSON structuur laten zien -> Ga ik doen met diagrammen.
 - [ ] Proces dataverwerking goed laten zien.
+- [ ] Brainstorm nog verder uitwerken??? (Dit ga ik terugkoppelen met docent en vul ik later aan of haal ik weg).
 
 ## Aannames onderzoeksvragen
 
@@ -113,8 +114,14 @@ De docenten hebben daarnaast ook een hele hoop algemene feedback gegeven. De pun
 - StartDurationFarePart. De minimumtijd voor dit tariefdeel om van kracht te gaan.
 - EndDurationFarePart. De maximumtijd voor dit tariefdeel om van kracht te zijn. Na deze tijd gaat de prijs over naar een volgend tarief.
 - AreaManagerId. De beheerder die de tarieven hanteert. Kan gecombineerd worden met andere datasets om te achterhalen wie de exploitant is.
+- FareCalculationCode. De code die ik kan gebruiken om de beschrijving op te halen van het tariefdeel.
 - AmountFarePart. De hoeveelheid die men betaald in euro's per stapgrootte.
 - StepSizeFarePart. Nummer in aantal minuten die aangeeft hoeveel tijd verstrijkt totdat het bedrag in AmountFarePart meer wordt betaald.
+
+**Van [Tariefberekening](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-TARIEFBEREKENING/nfzq-8g7y)**:
+
+- FareCalculationCode. Hiermee koppel ik de data van Tariefdeel met deze dataset.
+- FareCalculationDesc. De beschrijving/naam van het tariefdeel.
 
 **Van [Gebiedsbeheerder](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEBIEDSBEHEERDER/2uc2-nnv3)**:
 
@@ -135,3 +142,17 @@ De docenten hebben daarnaast ook een hele hoop algemene feedback gegeven. De pun
 
 - AreaId. Zodat ik de data kan koppelen aan andere datasets die informatie bevatten van dezelfde parkeergarage.
 - GeoDataAsText. Deze data bevat kaart-omlijningen of kaartpunten. Deze moeten omgezet worden naar datapunten.
+
+## Doel visualisatie
+
+Wat ik uiteindelijk wil laten zien is een visualisatie die vertelt hoe makkelijk het is om een 24 uur per dag in de stad te leven en hoe bereikbaar Amsterdam is met de auto in die context. Ik ben persoonlijk erg benieuwd in hoeverre dit te zien is in de data.
+
+### Doel verwerken in schetsen
+
+De eerste schets die ik heb gemaakt is een visualisatie waarin je kan zien tot hoe laat parkeergarages open zijn in relatie tot hoe ver ze van de Dam af liggen. Dit doe ik door middel van een klok die van 12AM t/m 5AM en van 6PM t/m 11PM loopt. De wijzers tonen de afstand tot de Dam in kilometers. De parkeergarages worden uitgezet op hoe laat ze sluiten en hoe dicht ze bij de Dam liggen.
+
+Ik zit er zelf aan te denken om ook andere belangrijke stadsdelen en monumenten mee te pakken, zoals het gebied rondom Amsterdam Zuid, de Rai en het station Sloterdijk. Ik zou graag willen weten of dit ook een goede stap is om te zetten.
+
+![Schets 1](docs/sketch_1.png)
+
+![Schets 2](docs/sketch_2.png)
