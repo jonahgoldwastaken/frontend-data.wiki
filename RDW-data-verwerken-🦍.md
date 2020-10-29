@@ -12,7 +12,7 @@ Zoals je ziet kan ik onderlinge verbinden maken tussen alle datasets. De bedoeli
 
 De data-structuur waarin ik de datasets wil omvormen is een array met daarin alle gebiedsbeheerders die parkeergebieden exploiteren in Amsterdam, opgemaakt in objecten. Elk object bevat een id, beschrijving, tariefdelen die de gebiedsbeheerder hanteert en de parkeergebieden die de beheerder exploiteert.
 
-Elk tariefdeel is een object met een hoeveelheid in euro's, stapgrootte in minuten en een boolean die aangeeft of het tarief op dit moment nog wordt gehanteerd.
+Elk tariefdeel is een object met een hoeveelheid in euro's, stapgrootte in minuten en een datum waarop het tarief is ingegaan en uitgegaan (als deze niet meer in gebruik is).
 
 De parkeergebieden zijn objecten met een id, beschrijving, gebruiksdoel, een coördinaten-object, een array met veranderingen in het "24-uur uitrijden"-beleid van het gebied en openingstijden per dag opgedeeld in arrays die ook aangeven wanneer de openingstijden in en uit zijn gegaan. 
 
