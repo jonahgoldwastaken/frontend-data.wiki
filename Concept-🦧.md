@@ -96,7 +96,7 @@ De docenten hebben daarnaast ook een hele hoop algemene feedback gegeven. De pun
 - Days: Weekdag in hoofdletters.
 - EnterFrom. Tijd die laat zien vanaf welke tijd je kan inrijden voor een bepaalde dag.
 - EnterUntil. Tijd die laat zien tot wanneer je mag inrijden.
-- StartOfPeriod en EndOfPeriod. Deze data (in getalvorm) laten zien wanneer de inrijd-tijden in dezelfde rij van kracht zijn geweest. Hiermee kan ik veranderingen over de tijd heen laten zien.
+- StartOfPeriod en EndOfPeriod. Deze data (als string) laten zien wanneer de inrijd-tijden in dezelfde rij van kracht zijn geweest. Hiermee kan ik veranderingen over de tijd heen laten zien.
 
 ### Wat is de gemiddelde sluitingstijd van de parkeergarages
 
@@ -104,7 +104,7 @@ De docenten hebben daarnaast ook een hele hoop algemene feedback gegeven. De pun
 
 - AreaId. Zodat ik de data kan koppelen aan andere datasets die informatie bevatten van dezelfde parkeergarage.
 - EnterUntil. Tijd die laat zien tot wanneer je mag inrijden.
-- StartOfPeriod en EndOfPeriod. Deze data (in getalvorm) laten zien wanneer de inrijd-tijden in dezelfde rij van kracht zijn geweest. Hiermee kan ik veranderingen over de tijd heen laten zien.
+- StartOfPeriod en EndOfPeriod. Deze data (als string) laten zien wanneer de inrijd-tijden in dezelfde rij van kracht zijn geweest. Hiermee kan ik veranderingen over de tijd heen laten zien.
 
 ### Veranderen gebiedsbeheerders hun prijzen voor 24-uurs garages
 
