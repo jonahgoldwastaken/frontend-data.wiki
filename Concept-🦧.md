@@ -50,15 +50,17 @@ Op 28 oktober heb ik feedback gekregen van een van mijn klasgenoten. Deze feedba
 
 De docenten hebben daarnaast ook een hele hoop algemene feedback gegeven. De punten de ze geven zijn niet allemaal toepasbaar voor mij, maar dit zijn de feedback punten die ik zeker meeneem in mijn proces:
 
-- [x] Duidelijk maken wat de variabelen zijn die ik ga gebruiken per deelvraag.
-- [x] Data dat nog ontbreekt ook duidelijk aangeven.
-- [x] Maak aannames op basis van de onderzoeksvragen.
-- [x] Leg de data uit die ik gebruik.
-- [x] Zet nog meer links in de README naar de wiki.
-- [x] Stakeholders in de debriefing!!!
-- [X] JSON structuur laten zien -> Ga ik doen met diagrammen.
-- [ ] Proces dataverwerking goed laten zien.
-- [ ] Brainstorm nog verder uitwerken??? (Dit ga ik terugkoppelen met docent en vul ik later aan of haal ik weg).
+- Duidelijk maken wat de variabelen zijn die ik ga gebruiken per deelvraag.
+- Data dat nog ontbreekt ook duidelijk aangeven.
+- Maak aannames op basis van de onderzoeksvragen.
+- Leg de data uit die ik gebruik.
+- Zet nog meer links in de README naar de wiki.
+- Stakeholders in de debriefing!!!
+- JSON structuur laten zien -> Ga ik doen met diagrammen.
+- Proces dataverwerking goed laten zien.
+- Brainstorm nog verder uitwerken??? (Dit ga ik terugkoppelen met docent en vul ik later aan of haal ik weg).
+
+Ik zal de voortgang van deze feedback bijhouden in [Dit issue](https://github.com/theonejonahgold/functional-programming/issues/2)
 
 ## Aannames onderzoeksvragen
 
