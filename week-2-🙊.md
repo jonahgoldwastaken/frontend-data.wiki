@@ -71,7 +71,8 @@ De parkeerdata is gewoon niet interessant. Ik heb geen flauw idee of dit concept
 - Eerste schetsen visualisatie gemaakt.
 - Diagrammen voor de RDW data gemaakt.
 - Peer review gegeven.
-- Wiki opgeschoond en hier-en-daar feedback van docenten verwerkt.
+- Feedback van docenten deels verwerkt.
+- Wiki deels opgeschoond.
 - Fetch functies geschreven -> begonnen met verwerken RDW data.
 
 ### Waar loop ik vast?
