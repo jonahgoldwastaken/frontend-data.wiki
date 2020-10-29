@@ -6,6 +6,8 @@ Ik heb een diagram gemaakt met de data-structuur hoe ik het straks in ga laden. 
 
 ![Datasets voordat ik ze heb verwerkt](docs/rdw_before.png)
 
+> [Open de afbeelding](docs/rdw_before.png)
+
 Zoals je ziet kan ik onderlinge verbinden maken tussen alle datasets. De bedoeling is dan ook dat ik alle data die te combineren valt combineer tot een structuur die ik kan gebruiken voor data-visualisaties.
 
 ## Verwerkte data-structuur
@@ -17,3 +19,5 @@ Elk tariefdeel is een object met een hoeveelheid in euro's, stapgrootte in minut
 De parkeergebieden zijn objecten met een id, beschrijving, gebruiksdoel, een coördinaten-object, een array met veranderingen in het "24-uur uitrijden"-beleid van het gebied en openingstijden per dag opgedeeld in arrays die ook aangeven wanneer de openingstijden in en uit zijn gegaan. 
 
 ![Data-structuur waarin ik de data omvorm, zoals hiervoor beschreven](docs/rdw_after.png)
+
+> [Open de afbeelding](docs/rdw_after.png)
