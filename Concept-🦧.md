@@ -60,7 +60,7 @@ De docenten hebben daarnaast ook een hele hoop algemene feedback gegeven. De pun
 - Proces dataverwerking goed laten zien.
 - Brainstorm nog verder uitwerken??? (Dit ga ik terugkoppelen met docent en vul ik later aan of haal ik weg).
 
-Ik zal de voortgang van deze feedback bijhouden in [Dit issue](https://github.com/theonejonahgold/functional-programming/issues/2)
+Ik zal de voortgang van deze feedback-punten bijhouden in [Dit issue](https://github.com/theonejonahgold/functional-programming/issues/2).
 
 ## Aannames onderzoeksvragen
 
