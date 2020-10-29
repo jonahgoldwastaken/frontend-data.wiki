@@ -14,4 +14,4 @@
 ## Proces logboek
 
 - [Week 1 🙉](https://github.com/theonejonahgold/functional-programming/wiki/week-1-🙉)
-- [Week 2 🙉](https://github.com/theonejonahgold/functional-programming/wiki/week-2-🙊)
+- [Week 2 🙊](https://github.com/theonejonahgold/functional-programming/wiki/week-2-🙊)
