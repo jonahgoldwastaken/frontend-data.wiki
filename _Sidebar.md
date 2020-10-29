@@ -19,4 +19,3 @@
 ## Work in progress
 
 - [Concept 🦧](https://github.com/theonejonahgold/functional-programming/wiki/Concept-🦧)
-- [RDW API](https://github.com/theonejonahgold/functional-programming/wiki/API)
