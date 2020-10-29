@@ -1,4 +1,4 @@
-# Proces logboek week 1
+# Proces logboek week 2
 
 ## 📅 Maandag 26 oktober
 
@@ -16,10 +16,10 @@ Ik moet nog mijn onderzoeksvraag afronden, en ik heb het gevoel dat ik in tijdsn
 
 ### Wat ga ik morgen doen?
 
-1. Thema van de Volkskrant in debriefing schrijven.
-2. Invalshoeken onderzoeken.
-3. Gekozen onderzoeksvragen vaststellen.
-4. Data diagrammen maken.
+- Thema van de Volkskrant in debriefing schrijven.
+- Invalshoeken onderzoeken.
+- Gekozen onderzoeksvragen vaststellen.
+- Data diagrammen maken.
 
 ## 📅 Dinsdag 27 oktober
 
@@ -65,5 +65,23 @@ De parkeerdata is gewoon niet interessant. Ik heb geen flauw idee of dit concept
 - Alvast kijken hoe ik data in D3 in kan laden (tijd over).
 
 ## 📅 Donderdag 29 oktober
+
+### Wat heb ik vandaag gedaan?
+
+- Eerste schetsen visualisatie gemaakt.
+- Diagrammen voor de RDW data gemaakt.
+- Peer review gegeven.
+- Wiki opgeschoond en hier-en-daar feedback van docenten verwerkt.
+- Fetch functies geschreven -> begonnen met verwerken RDW data.
+
+### Waar loop ik vast?
+
+Niet echt ergens. Ik moet gewoon gaan vlammen om morgen iets te hebben dat ik kan laten zien.
+
+### Wat ga ik morgen doen?
+
+- Diagram voor flow verwerking RDW data afmaken.
+- Code tikken als een bezetene.
+- Feedback verder verwerken van [Vincent](https://github.com/theonejonahgold/functional-programming/issues/3) en de [docenten](https://github.com/theonejonahgold/functional-programming/issues/2).
 
 ## 📅 Vrijdag 30 oktober
