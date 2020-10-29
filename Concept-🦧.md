@@ -129,7 +129,7 @@ De docenten hebben daarnaast ook een hele hoop algemene feedback gegeven. De pun
 - ExitPossibleAllDay. Getal van 0 of 1 die aangeeft of je 24 uur uit kan rijden bij een parkeergarage.
 - StartOfPeriod en EndOfPeriod. Deze data (in getalvorm) laten zien wanneer een situatie (24 uur uitrijden of niet) van kracht is geweest. Hiermee kan ik eventueel jaarlijkse trend aangeven.
 
-## Waar zitten de meeste garages die 24 uur toegankelijk zijn
+### Waar zitten de meeste garages die 24 uur toegankelijk zijn
 
 **Van [Geometrie gebied](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEOMETRIE-GEBIED/nsk3-v9n7)**:
 
