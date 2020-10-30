@@ -22,14 +22,19 @@ Ik denk dat het erg interessant is om op die tarieven in te gaan, maar er is ook
 
 Hoe erg ondersteunen parkeergarages de 24-uurs economie in Amsterdam?
 
+Ik denk dat deze hoofdvraag niet goed uit de verf komt als ik geen data vergaar over de faciliteiten om de parkeergarages heen. Deze data kost erg veel moeite om te vergaren, dus laat ik dat even voor wat het is nu. Naar [feedback van Chelsea](https://github.com/theonejonahgold/functional-programming/issues/4) herformuleer ik de hoofdvraag naar iets wat meer ingaat over de parkeergarages zelf, in plaats van wat er om de parkeergarages heen plaatsvindt.
+
+Welke relatie is er tussen de afstand en de beschikbaarheid van parkeergarages tot hot-spots in de stad?
+
 ### Onderzoeksvragen
 
-- Bij hoeveel parkeergarages kan je 24 uur inrijden?
+- Waar bevinden de parkeergarages zich?
+- Bij hoeveel parkeergarages kan je 24 uur per dag inrijden?
 - Wat is de gemiddelde sluitingstijd van de parkeergarages?
 - Veranderen gebiedsbeheerders hun prijzen voor 24-uurs garages?
 - Bij hoeveel parkeergarages kan je 24 uur per dag uitrijden?
   - Sinds wanneer kan je dit?
-- Waar zitten de meeste garages die 24 uur toegankelijk zijn?
+- Wat is de capaciteit van de parkeergarages?
 
 ## Gebruikte datasets
 
@@ -41,6 +46,7 @@ Hoe erg ondersteunen parkeergarages de 24-uurs economie in Amsterdam?
 - [Data die de gebiedsbeheerder-codes koppelt aan de naam van de gebiedsbeheerer](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEBIEDSBEHEERDER/2uc2-nnv3)
 - [Geometriedata over de parkeerplaatsen, laat zien waar ze zich bevinden](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEOMETRIE-GEBIED/nsk3-v9n7)
 - [Data die het doel van het parkeergebied uitlicht](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEBRUIKSDOEL/qidm-7mkf)
+- [Data die vertelt hoeveel parkeeplekken en laders beschikbaar ](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIFICATIES-PARKEERGEBIED/b3us-f26s)
 
 Wat ik eigenlijk nog wilde onderzoeken is waar de meeste faciliteiten in de stad liggen die profiteren van parkeergarages met 24 uur toegang en/of uitrijd-mogelijkheid. Dit kon ik niet zo een-twee in een formaat vinden die ik kan combineren met mijn huidige dataset.
 
@@ -71,6 +77,13 @@ Ik zal de voortgang van deze feedback-punten bijhouden in [Dit issue](https://gi
 - Rond de zuidas, en richting het IJ (Centraal Station).
 
 ## Gebruikte variabelen
+
+### Waar bevinden de parkeergarages zich?
+
+**Van [Geometrie gebied](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEOMETRIE-GEBIED/nsk3-v9n7)**:
+
+- AreaId. Zodat ik de data kan koppelen aan andere datasets die informatie bevatten van dezelfde parkeergarage.
+- GeoDataAsText. Deze data bevat kaart-omlijningen of kaartpunten. Deze moeten omgezet worden naar datapunten.
 
 ### Voor alle data die AreaId bevat
 
@@ -138,12 +151,12 @@ Ik zal de voortgang van deze feedback-punten bijhouden in [Dit issue](https://gi
 - ExitPossibleAllDay. Getal van 0 of 1 die aangeeft of je 24 uur uit kan rijden bij een parkeergarage.
 - StartOfPeriod en EndOfPeriod. Deze data (in getalvorm) laten zien wanneer een situatie (24 uur uitrijden of niet) van kracht is geweest. Hiermee kan ik eventueel jaarlijkse trend aangeven.
 
-### Waar zitten de meeste garages die 24 uur toegankelijk zijn
+### Wat is de capaciteit van de parkeergarages?
 
-**Van [Geometrie gebied](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEOMETRIE-GEBIED/nsk3-v9n7)**:
+**Van [Specificatie gebied]**:
 
 - AreaId. Zodat ik de data kan koppelen aan andere datasets die informatie bevatten van dezelfde parkeergarage.
-- GeoDataAsText. Deze data bevat kaart-omlijningen of kaartpunten. Deze moeten omgezet worden naar datapunten.
+- Capacity. Aantal beschikbare parkeerplekken.
 
 ## Doel visualisatie
 
