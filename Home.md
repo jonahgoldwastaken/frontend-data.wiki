@@ -19,6 +19,11 @@ Hieronder vindt je de inhoudsopgave. Deze bevindt zich ook rechts van de pagina.
 - [Oefenen met survey data 🙈](https://github.com/theonejonahgold/functional-programming/wiki/Oefenen-met-survey-data-🙈)
 - [RDW Data verwerken 🦍](https://github.com/theonejonahgold/functional-programming/wiki/RDW-data-verwerken-🦍)
 
+### Proces logboek
+
+- [Proces: week 1 🙉](https://github.com/theonejonahgold/functional-programming/wiki/Proces:-week-1-🙉)
+- [Proces: week 2 🙊](https://github.com/theonejonahgold/functional-programming/wiki/Proces:-week-2-🙊)
+
 ## Functional Programming Principes toegepast
 
 Deze links verwijzen naar pagina's buiten deze wiki. Je zal de wiki dus verlaten als je op een van deze links klikt.
@@ -28,10 +33,5 @@ Deze links verwijzen naar pagina's buiten deze wiki. Je zal de wiki dus verlaten
 - [Data immutability](https://github.com/cmda-tt/course-20-21/blob/master/examples/functional-patterns/immutability.md)
 - [Currying](https://en.wikipedia.org/wiki/Currying)
 - [Higher order functions](https://github.com/cmda-tt/course-20-21/blob/master/examples/functional-patterns/ho-functions.md)
-
-### Proces logboek
-
-- [Proces: week 1 🙉](https://github.com/theonejonahgold/functional-programming/wiki/Proces:-week-1-🙉)
-- [Proces: week 2 🙊](https://github.com/theonejonahgold/functional-programming/wiki/Proces:-week-2-🙊)
 
 Pas op voor de apen, ze kunnen bijten.
