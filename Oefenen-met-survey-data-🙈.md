@@ -106,6 +106,8 @@ function parsePet([species, name]) {
 
 ![Versie 1 van diagrammen die de ruwe data, edge cases, eindresultaat en flow bevatten](docs/pet_diagram_v1.png)
 
+> [Open de afbeelding](docs/pet_diagram_v1.png)
+
 Ik weet trouwens dat tuple tegenwoordig de betekenis "readonly array with fixed length" en de arrays die ik gebruik niet readonly zijn. Het komt echter wel in de buurt, en aangezien de Tuple primitive type nog [in proposal](https://github.com/tc39/proposal-record-tuple) is, moeten we nog even wachten op "echte" tuples.
 
 ### Van diagram naar realiteit
@@ -119,6 +121,8 @@ Het was een onwijze uitdaging om dit te implementeren. De grootste roadblock was
 
 ![Versie 2 van diagrammen die de ruwe data, edge cases, eindresultaat en flow bevatten](docs/pet_diagram_v2.png)
 
+> [Open de afbeelding](docs/pet_diagram_v2.png)
+
 Hierop kon ik een flink stuk voortborduren. De logica had ik vrij snel geschreven, alleen zat er een hele nare bug in waardoor ik per reduce de resultaten van het huidige antwoord + alle navolgende antwoorden op 1 plek kreeg. Ik dacht eerst dat dit te maken had met dat ik alles in arrays stop, dus heb ik besloten om de namen en hoeveelheden in een object te stoppen met keys 'amount' en 'names'. De waardes van deze keys blijven wel arrays van tuples. Ik heb deze aanpassing in de uiteindelijke versie van de diagrammen verwerkt, die je aan het einde van dit document vindt.
 
 Nadat ik hier heel lang mee bezig te was geweest, kwam ik er uiteindelijk achter dat het probleem lag bij het direct overnemen van de accumulator. Op een of andere manier maakte ik geen kopie hiervan, en manipuleerde ik de accumulator direct (en veroorzaakte zo side-effects 😱). Hierdoor ging het allemaal op de schop, en heb dat [snel aangepast in deze commit](https://github.com/theonejonahgold/functional-programming/blob/32d5970cb4183699e5189ce7f26c4430fbc8c51b/src/helpers/pets.ts#L111) door de Ramda functie [clone](http://ramdajs.com/docs/#clone) te gebruiken, die dat heel netjes voor mij regelt. Ik dacht dat het met de Ramda reduce function te maken had, dus had ik deze omgezet naar een Array.reduce function met dezelfde logica. Dit bleek uiteindelijk niet nodig, dus heb ik dat na wat ik hieronder vertel weer [teruggezet](https://github.com/theonejonahgold/functional-programming/commit/3885ba90e28db4b738daeea7e40675dc5dc3377a)
@@ -126,6 +130,8 @@ Nadat ik hier heel lang mee bezig te was geweest, kwam ik er uiteindelijk achter
 De data is verwerkt door de reducer! Ik zag allen nog wat kleine problemen met de uiteindelijke data. Sommige items hadden alleen een aantal, sommige items alleen een soort en sommige items alleen een naam. Deze fouten hebben ik met een [filter](https://github.com/theonejonahgold/functional-programming/blob/32d5970cb4183699e5189ce7f26c4430fbc8c51b/src/helpers/pets.ts#L146) opgelost, die deze data verder nog opschoont. De manier hoe ik met mensen die huisdiersoorten in meervoud hebben ingevuld vond ik niet netjes, en heb het zo gemaakt dat er [geen onderscheid meer is](https://github.com/theonejonahgold/functional-programming/blob/daac25c70630745d0707525bf227d191adf16e8d/src/helpers/pets.ts#L97). Er mistten ook nog wat items in validPets en in de petLookUpTable en heb deze toegevoegd (commit [1](https://github.com/theonejonahgold/functional-programming/commit/98288ffd4bf5b262937b36a8bb777fdb1bf8dbc1) en [2](https://github.com/theonejonahgold/functional-programming/commit/52865097b4c7a759a561d787d6275cedb3d6d1a5)).
 
 ![Uiteindelijke diagrammen die de ruwe data, edge cases, eindresultaat en flow bevatten](docs/pet_diagram_final.png)
+
+> [Open de afbeelding](docs/pet_diagram_final.png)
 
 Een paar edge cases tijdens het verwerken van de dataset die op een aparte manier zijn verwerkt:
 
