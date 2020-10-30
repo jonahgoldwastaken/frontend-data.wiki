@@ -27,8 +27,6 @@ De code schrijven gaat mij eigenlijk wel makkelijker af dan ik had gedacht. Ik h
 5. Hierna geef ik de talen een hoofdletter, is wel zo netjes natuurlijk.
 6. In [deze](https://github.com/theonejonahgold/functional-programming/commit/c2bda68bd7cb2854dd2c2157dced86fa7886e605) commit voeg ik een functie toe die de talen op alfabetische volgorde sorteert, zodat de antwoorden nog netter worden weergegeven.
 
-<!-- TODO: Nieuwe functie voor uitvinden hoeveelheid instances van gesproken taal? -->
-
 ## Momentje van rust en reflectie
 
 Nadat ik deze code had geschreven, heb ik mij een dag gefocust op de documentatie en de opzet van mijn repository zodat ik een paar handelingen niet meer handmatig hoef uit te voeren (zoals het compileren van TypeScript en het opnieuw opstarten van Node).
@@ -128,5 +126,13 @@ Nadat ik hier heel lang mee bezig te was geweest, kwam ik er uiteindelijk achter
 De data is verwerkt door de reducer! Ik zag allen nog wat kleine problemen met de uiteindelijke data. Sommige items hadden alleen een aantal, sommige items alleen een soort en sommige items alleen een naam. Deze fouten hebben ik met een [filter](https://github.com/theonejonahgold/functional-programming/blob/32d5970cb4183699e5189ce7f26c4430fbc8c51b/src/helpers/pets.ts#L146) opgelost, die deze data verder nog opschoont. De manier hoe ik met mensen die huisdiersoorten in meervoud hebben ingevuld vond ik niet netjes, en heb het zo gemaakt dat er [geen onderscheid meer is](https://github.com/theonejonahgold/functional-programming/blob/daac25c70630745d0707525bf227d191adf16e8d/src/helpers/pets.ts#L97). Er mistten ook nog wat items in validPets en in de petLookUpTable en heb deze toegevoegd (commit [1](https://github.com/theonejonahgold/functional-programming/commit/98288ffd4bf5b262937b36a8bb777fdb1bf8dbc1) en [2](https://github.com/theonejonahgold/functional-programming/commit/52865097b4c7a759a561d787d6275cedb3d6d1a5)).
 
 ![Uiteindelijke diagrammen die de ruwe data, edge cases, eindresultaat en flow bevatten](docs/pet_diagram_final.png)
+
+Een paar edge cases tijdens het verwerken van de dataset die op een aparte manier zijn verwerkt:
+
+- Irrelevante waardes worden weggefilterd uit de data.
+- De data-entry van personen die geen huisdieren hebben is een string met de tekst "Heeft geen huisdieren".
+- Sommige mensen hebben het ras van hun huisdier opgegeven, dit wordt omgezet naar het soort huisdier.
+- Er wordt niks gedaan met huisdiersoorten die in meervoud zijn opgegeven. Die worden letterlijk overgenomen. Getallen hier voor of na worden toegevoegd aan de hoeveelheid.
+- Sommige mensen hadden bijvoorbeeld aangegeven welke huisdieren ze bij hun vader en moeder hebben. Deze data wordt samengevoegd naar één lijst met huisdieren.
 
 Overigens heb ik tijdens dit proces talloze functies geschreven en herschreven. Het is echter te veel om op te noemen. Maar wat ik hier vooral heb geleerd is dat je met een goede basislaag aan utilities alles kan omzetten naar je eigen hand. Dit was oprecht een moeilijke uitdaging. Ik heb heel lang lopen peinzen over accumuluator-issue, en weet dus nu: altijd je variabelen klonen, ongeacht of het overbodig is of niet (maar dan met meer mate 🤓).
