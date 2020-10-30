@@ -70,11 +70,12 @@ Ik zal de voortgang van deze feedback-punten bijhouden in [Dit issue](https://gi
 
 ## Aannames onderzoeksvragen
 
+- Naarmate je verder naar het centrum toe gaat vanaf de ring, zullen er rondom steeds meer parkeerplaatsen komen.
 - Er zijn veel parkeergarages waar je 24 uur per dag uit kan rijden, iets minder veel waar je 24 uur per dag in kan rijden.
 - Ik denk dat de gemiddelde sluitingstijd van een parkeergarage zo'n 12 uur 's nachts zal zijn.
 - Ik denk dat parkeergarages 's nachts niet hun tarieven veranderen.
 - Ik denk dat je bij alle parkeergarages binnen de ring 24 uur per dag uit kan rijden.
-- Rond de zuidas, en richting het IJ (Centraal Station).
+- De capaciteit van de parkeerplaatsen neemt af naarmate je verder naar het centrum toe gaat.
 
 ## Gebruikte variabelen
 
