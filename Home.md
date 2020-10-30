@@ -12,12 +12,14 @@ Hieronder vindt je de inhoudsopgave. Deze bevindt zich ook rechts van de pagina.
 
 - [Introductie 🐵](https://github.com/theonejonahgold/functional-programming/wiki/Introductie-🐵)
 - [Debriefing 🐒](https://github.com/theonejonahgold/functional-programming/wiki/Debriefing-🐒)
+- [Concept 🦧](https://github.com/theonejonahgold/functional-programming/wiki/Concept-🦧)
 
 ### Dataverwerking
 
 - [Oefenen met survey data 🙈](https://github.com/theonejonahgold/functional-programming/wiki/Oefenen-met-survey-data-🙈)
+- [RDW Data verwerken 🦍](https://github.com/theonejonahgold/functional-programming/wiki/RDW-data-verwerken-🦍)
 
 ### Proces logboek
 
 - [Proces: week 1 🙉](https://github.com/theonejonahgold/functional-programming/wiki/Proces:-week-1-🙉)
-- [Proces: week 2 🙉](https://github.com/theonejonahgold/functional-programming/wiki/Proces:-week-2-🙊)
+- [Proces: week 2 🙊](https://github.com/theonejonahgold/functional-programming/wiki/Proces:-week-2-🙊)
