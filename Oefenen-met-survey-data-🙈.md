@@ -27,6 +27,8 @@ De code schrijven gaat mij eigenlijk wel makkelijker af dan ik had gedacht. Ik h
 5. Hierna geef ik de talen een hoofdletter, is wel zo netjes natuurlijk.
 6. In [deze](https://github.com/theonejonahgold/functional-programming/commit/c2bda68bd7cb2854dd2c2157dced86fa7886e605) commit voeg ik een functie toe die de talen op alfabetische volgorde sorteert, zodat de antwoorden nog netter worden weergegeven.
 
+Er waren gelukkig geen edge-cases zoals lege antwoorden en dergelijken waar ik rekening mee hoefde te houden. Ongeldige talen zijn alleen wel weggefilterd dus.
+
 ## Momentje van rust en reflectie
 
 Nadat ik deze code had geschreven, heb ik mij een dag gefocust op de documentatie en de opzet van mijn repository zodat ik een paar handelingen niet meer handmatig hoef uit te voeren (zoals het compileren van TypeScript en het opnieuw opstarten van Node).
