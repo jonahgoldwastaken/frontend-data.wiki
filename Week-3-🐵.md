@@ -15,9 +15,27 @@ Nergens. Het is alleen even wat verloren tijd inhalen.
 
 - De tijd die ik verloren heb vanochtend aan het proberen te fixen van TypeScript errors zetten op het verwerken van de RDW data.
 
+Ik heb alle data verwerkt, dus ik hoef morgen niet meer hieraan verder te werken
+
 ### Wat ga ik morgen doen
 
-- RDW data-verwerking afronden.
 - Project omzetten naar website.
 - D3 en bundler installeren.
 - Concept verder uitwerken.
+
+## 📅 Dinsdag 3 november
+
+### Wat heb ik vandaag gedaan
+
+- Project omgezet naar website
+- D3 en bundler geïnstalleerd
+- RDW Data pagina bijgewerkt in FP wiki
+
+### Waar loop ik vast
+
+Er is nu net even iets teveel om te doen, en ik begin motivatie zwaar te verliezen. Ik zit teveel binnen, en kom nauwelijks buiten. De winterdip begint daardoor echt als een donderslaag in te slaan.
+
+### Wat ga ik morgen doen?
+
+- Verder werken aan het concept
+- D3 voorbeelden bekijken
