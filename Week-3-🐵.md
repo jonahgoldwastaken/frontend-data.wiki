@@ -55,5 +55,6 @@ Ik moet nu gaan beginnen met D3, maar heb geen flauw idee hoe ik dit aan moet ga
 
 ### Wat ga ik morgen doen?
 
+- Voorbeelden bekijken.
 - Beginnen aan eindoplevering.
 - Verder Curran video's kijken.
