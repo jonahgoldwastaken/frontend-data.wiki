@@ -27,9 +27,9 @@ Ik heb alle data verwerkt, dus ik hoef morgen niet meer hieraan verder te werken
 
 ### Wat heb ik vandaag gedaan
 
-- Project omgezet naar website
-- D3 en bundler geïnstalleerd
-- RDW Data pagina bijgewerkt in FP wiki
+- Project omgezet naar website.
+- D3 en bundler geïnstalleerd.
+- RDW Data pagina bijgewerkt in FP wiki.
 
 ### Waar loop ik vast
 
@@ -37,9 +37,23 @@ Er is nu net even iets teveel om te doen, en ik begin motivatie zwaar te verliez
 
 ### Wat ga ik morgen doen?
 
-- Verder werken aan het concept
-- D3 voorbeelden bekijken
-- D3 course bekijken
+- Verder werken aan het concept.
+- D3 voorbeelden bekijken.
+- D3 course bekijken.
 
 ## 📅 Woensdag 4 november
 
+### Wat heb ik vandaag gedaan
+
+- Concept schetsen afgerond.
+- Functional Programming repo gefixt
+- Een paar Curran video's gekeken.
+
+### Waar loop ik vast
+
+Ik moet nu gaan beginnen met D3, maar heb geen flauw idee hoe ik dit aan moet gaan pakken. Ik ga morgen maar denk ik gewoon wat code schrijven.
+
+### Wat ga ik morgen doen?
+
+- Beginnen aan eindoplevering.
+- Verder Curran video's kijken.
