@@ -40,3 +40,6 @@ Er is nu net even iets teveel om te doen, en ik begin motivatie zwaar te verliez
 - Verder werken aan het concept
 - D3 voorbeelden bekijken
 - D3 course bekijken
+
+## 📅 Woensdag 4 november
+
