@@ -53,8 +53,26 @@ Er is nu net even iets teveel om te doen, en ik begin motivatie zwaar te verliez
 
 Ik moet nu gaan beginnen met D3, maar heb geen flauw idee hoe ik dit aan moet gaan pakken. Ik ga morgen maar denk ik gewoon wat code schrijven.
 
-### Wat ga ik morgen doen?
+### Wat ga ik morgen doen
 
 - Beginnen aan eindoplevering.
 - Verder Curran video's kijken.
 - Voorbeelden bekijken.
+
+## 📅 Donderdag 5 november
+
+### Wat heb ik vandaag gedaan
+
+- Concept gepresenteerd aan Volkskrant.
+- Basis voor de data-visualisatie gemaakt.
+- Veel documentatie gelezen.
+
+### Waar loop ik vast
+
+Nergens, maar ik begin wel gestresst te raken over de eindoplevering, en weet niet of ik alles op tijd af ga krijgen en dus moet gaan crunchen.
+
+### Wat ga ik morgen doen
+
+- Concept bijwerken naar de hand van de gegeven feedback.
+- Google API koppelen aan de website voor afstandsberekening.
+- Als ik tijd heb, verder aan D3.
