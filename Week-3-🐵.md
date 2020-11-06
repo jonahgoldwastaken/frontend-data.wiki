@@ -76,3 +76,20 @@ Nergens, maar ik begin wel gestresst te raken over de eindoplevering, en weet ni
 - Concept bijwerken naar de hand van de gegeven feedback.
 - Google API koppelen aan de website voor afstandsberekening.
 - Als ik tijd heb, verder aan D3.
+
+## 📅 Vrijdag 6 november
+
+### Wat heb ik vandaag gedaan
+
+- Hoofdvraag deels omgeschreven naar de hand van de feedback die Joris heeft geschreven.
+- Robert gevraagd om feedback en aanpak van de visualisatie.
+- Verder gewerkt aan D3, beginnetje gemaakt aan het refactoren van de code zodat de berekeningen via D3 gaan.
+
+### Waar loop ik vast
+
+Nergens, maar ik begin wel gestresst te raken over de eindoplevering, en weet niet of ik alles op tijd af ga krijgen en dus moet gaan crunchen.
+
+### Wat ga ik maandag
+
+- Polar plot af schrijven
+- Data gereed maken voor D3
