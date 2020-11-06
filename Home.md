@@ -38,4 +38,8 @@ Deze links verwijzen naar pagina's buiten deze wiki. Je zal de wiki dus verlaten
 - [Currying](https://en.wikipedia.org/wiki/Currying)
 - [Higher order functions](https://github.com/cmda-tt/course-20-21/blob/master/examples/functional-patterns/ho-functions.md)
 
+### Andere wiki's
+
+- [Functional Programming](https://github.com/theonejonahgold/functional-programming/wiki)
+
 Pas op voor de apen, ze kunnen bijten.

@@ -13,6 +13,7 @@
 
 ## Proces logboek
 
+<<<<<<< HEAD
 - [Week 1 🙉](https://github.com/theonejonahgold/functional-programming/wiki/week-1-🙉)
 - [Week 2 🙊](https://github.com/theonejonahgold/functional-programming/wiki/week-2-🙊)
 
@@ -25,3 +26,11 @@ Deze links verwijzen naar pagina's buiten deze wiki. Je zal de wiki dus verlaten
 - [Data immutability](https://github.com/cmda-tt/course-20-21/blob/master/examples/functional-patterns/immutability.md)
 - [Currying](https://en.wikipedia.org/wiki/Currying)
 - [Higher order functions](https://github.com/cmda-tt/course-20-21/blob/master/examples/functional-patterns/ho-functions.md)
+=======
+- [Week 3 🐵](https://github.com/theonejonahgold/functional-programming/wiki/Week-3-🐵)
+
+
+## Andere wiki's
+
+- [Functional Programming](https://github.com/theonejonahgold/functional-programming/wiki)
+>>>>>>> ff7ee80 (docs: add other wiki links to home and sidebar)
