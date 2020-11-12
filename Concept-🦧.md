@@ -41,12 +41,12 @@ Welke relatie is er tussen de afstand en de beschikbaarheid van parkeergarages t
 - [Data laat zien of de uitgangen van de parkeergarages 24 uur toegankelijk zijn.](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-PARKING-OPEN/figd-gux7)
 - [Data die laat zien vanaf en tot welk uur de parkeergarage inrijdbaar is op welke dagen.](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-PARKING-TOEGANG/edv8-qiyg)
 - [Data die alle delen van een tarief per gebiedsbeheerder tonen.](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-TARIEFDEEL/534e-5vdg)
-- [Data die die tariefdelen een beschrijving geven](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-TARIEFBEREKENING/nfzq-8g7y)
+- [Data die die tariefdelen een beschrijving geven.](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-TARIEFBEREKENING/nfzq-8g7y)
 - [Data die de gebieden een naam geeft](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEBIED/adw6-9hsg)
-- [Data die de gebiedsbeheerder-codes koppelt aan de naam van de gebiedsbeheerer](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEBIEDSBEHEERDER/2uc2-nnv3)
-- [Geometriedata over de parkeerplaatsen, laat zien waar ze zich bevinden](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEOMETRIE-GEBIED/nsk3-v9n7)
-- [Data die het doel van het parkeergebied uitlicht](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEBRUIKSDOEL/qidm-7mkf)
-- [Data die vertelt hoeveel parkeeplekken en laders beschikbaar ](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIFICATIES-PARKEERGEBIED/b3us-f26s)
+- [Data die de gebiedsbeheerder-codes koppelt aan de naam van de gebiedsbeheerer.](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEBIEDSBEHEERDER/2uc2-nnv3)
+- [Geometriedata over de parkeerplaatsen, laat zien waar ze zich bevinden.](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEOMETRIE-GEBIED/nsk3-v9n7)
+- [Data die het doel van het parkeergebied uitlicht.](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEBRUIKSDOEL/qidm-7mkf)
+- [Data die vertelt hoeveel parkeeplekken en laders beschikbaar zijn.](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIFICATIES-PARKEERGEBIED/b3us-f26s)
 
 Wat ik eigenlijk nog wilde onderzoeken is waar de meeste faciliteiten in de stad liggen die profiteren van parkeergarages met 24 uur toegang en/of uitrijd-mogelijkheid. Dit kon ik niet zo een-twee in een formaat vinden die ik kan combineren met mijn huidige dataset.
 
@@ -192,3 +192,51 @@ De hoofdvraag heb ik een beetje aangepast naar de feedback die is gegeven. De on
 
 Hoe goed worden verschillende bevolkingsgroepen gerepresenteerd als het gaat om parkeermogelijkheden voor aantrekkelijke locaties (hot-spots)?
 
+## Catastrofe
+
+Tijdens het maken van de data-visualisatie kwam ik erachter dat de data die ik nodig had voor de data-visualisatie helemaal niet had, of deels niet kon vergaren. Openingstijden waren vooral verwerkt in de beschrijvingen van parkeergebieden, tarieven waren gekoppeld aan beheerders i.p.v. gebieden (je wist niet welk tarief voor welk gebied werd gehanteerd) en de 24-uur-open variabele was ook niet ingevuld in de regio Amsterdam. Hierdoor moet ik mijn concept voor een heel groot deel omgooien, om dezelfde datavisualisatie aan te kunnen houden. Ik heb daarom ook een groot deel van de variabelen die ik gebruikte weg kunnen gooien, waardoor ik nu met het volgende overblijf.
+
+### Nieuwe onderzoeksvragen
+
+De hoofdvraag blijft hetzelfde, maar ik moet mijn onderzoeksvragen wel aanpassen omdat ze niet meer passen bij de data die ik gebruik. De onderzoeksvragen zijn:
+
+- Hoe ver bevinden de parkeergarages zich van de hot-spot?
+- Wat is de gemiddelde opengings- en sluitingstijd van de parkeergarages?
+- Wat is de capaciteit van de parkeergarages?
+
+Een heel stuk minder vragen, maar dat komt dus omdat er echt nauwelijks data beschikbaar is. De dataset die is aangeleverdd is grotendeels incompleet, waardoor er dus dit soort concessies gemaakt moeten worden.
+
+## Nieuwe aannames
+
+- De parkeerplaatsen zullen het meest binnen 5km liggen van de hotspots. Amsterdam is nou eenmaal niet zo groot.
+- De gemiddelde openingstijd is 9 uur en de gemiddelde sluitingstijd is 6 uur.
+- De capactiteit zal wel rond de 200 per parkeerplaats liggen.
+
+### Nieuwe datasets
+
+- [Data die de gebieden een naam geeft](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEBIED/adw6-9hsg)
+- [Data die laat zien vanaf en tot welk uur de parkeergarage inrijdbaar is op welke dagen.](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-PARKING-TOEGANG/edv8-qiyg)
+- [Data die vertelt hoeveel parkeeplekken en laders beschikbaar zijn.](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIFICATIES-PARKEERGEBIED/b3us-f26s)
+- [Geometriedata over de parkeerplaatsen, laat zien waar ze zich bevinden.](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEOMETRIE-GEBIED/nsk3-v9n7)
+
+### Nieuwe variabelen
+
+**Uit [Gebied](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEBIED/adw6-9hsg)**:
+
+- AreaId: De unieke identifier. Dit variabel is voor elk parkeergebeid uniek
+- AreaDesc: De beschrijving, ofwel de naam van het parkeergebied voor de beheerder.
+
+**Uit [Parking toegang](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-PARKING-TOEGANG/edv8-qiyg)**:
+
+- EnterFrom: De openingstijd van de ingang van een parkeergebied.
+- EnterUntil: De sluitingstijd van de ingang van een parkeegebied.
+
+**Uit [Specificaties gebied](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIFICATIES-PARKEERGEBIED/b3us-f26s)**:
+
+- Capacity: De hoeveelheid beschikbare plekken op een parkeergebied.
+
+**Uit [Geometrie gebied](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEOMETRIE-GEBIED/nsk3-v9n7)**:
+
+- GeometryAsTest: De locatie in een geo point (punt op het coördinatenstelsel) of polygon (de omlijning van de locatie in coördinaten geschreven).
+
+Ik hoop zo mijn visualisatie af te kunnen ronden en het nog een soort van werkende te houden.
