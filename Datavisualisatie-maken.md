@@ -61,5 +61,5 @@ Ik heb veel geleerd over D3, en het toepassen van verschillende aspecten van D3 
 
 ### Voorbeelden en tips gebruikt
 
-- [Polar Plot van Mike Bostock](https://bl.ocks.org/mbostock/4583749) voor de opzet van een polar plot, en hoe je het überhaupt moet schrijven.
+- [Polar Plot (v4) van Vikky Ambarkar](https://bl.ocks.org/vikkya/09014cc55d4475b60618e5df5432c808) voor de opzet van een polar plot, en hoe je het überhaupt moet schrijven.
 - [d3.lineRadial van Fil](https://observablehq.com/@d3/d3-lineradial) en [Dit stackoverflow antwoord van ene Mark](https://stackoverflow.com/questions/33695073/javascript-polar-scatter-plot-using-d3-js) voor het maken van mijn plotter.
