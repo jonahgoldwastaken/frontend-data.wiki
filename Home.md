@@ -10,14 +10,14 @@ Hieronder vindt je de inhoudsopgave. Deze bevindt zich ook rechts van de pagina.
 
 ### Opdracht
 
-- [Introductie 🐵](https://github.com/theonejonahgold/functional-programming/wiki/Introductie-🐵)
-- [Debriefing 🐒](https://github.com/theonejonahgold/functional-programming/wiki/Debriefing-🐒)
-- [Concept 🦧](https://github.com/theonejonahgold/functional-programming/wiki/Concept-🦧)
+- [Introductie 🐵](https://github.com/theonejonahgold/frontend-data/wiki/Introductie-🐵)
+- [Debriefing 🐒](https://github.com/theonejonahgold/frontend-data/wiki/Debriefing-🐒)
+- [Concept 🦧](https://github.com/theonejonahgold/frontend-data/wiki/Concept-🦧)
 
 ### Dataverwerking
 
-- [Oefenen met survey data 🙈](https://github.com/theonejonahgold/functional-programming/wiki/Oefenen-met-survey-data-🙈)
-- [RDW Data verwerken 🦍](https://github.com/theonejonahgold/functional-programming/wiki/RDW-data-verwerken-🦍)
+- [Oefenen met survey data 🙈](https://github.com/theonejonahgold/frontend-data/wiki/Oefenen-met-survey-data-🙈)
+- [RDW Data verwerken 🦍](https://github.com/theonejonahgold/frontend-data/wiki/RDW-data-verwerken-🦍)
 
 ## D3
 
@@ -25,8 +25,8 @@ Hieronder vindt je de inhoudsopgave. Deze bevindt zich ook rechts van de pagina.
 
 ### Proces logboek
 
-- [Proces: week 1 🙉](https://github.com/theonejonahgold/functional-programming/wiki/Proces:-week-1-🙉)
-- [Proces: week 2 🙊](https://github.com/theonejonahgold/functional-programming/wiki/Proces:-week-2-🙊)
+- [Proces: week 1 🙉](https://github.com/theonejonahgold/frontend-data/wiki/Proces:-week-1-🙉)
+- [Proces: week 2 🙊](https://github.com/theonejonahgold/frontend-data/wiki/Proces:-week-2-🙊)
 - [Proces: week 3 🐵](https://github.com/theonejonahgold/frontend-data/wiki/Week-3-🐵)
 
 ## Functional Programming Principes toegepast
@@ -38,9 +38,5 @@ Deze links verwijzen naar pagina's buiten deze wiki. Je zal de wiki dus verlaten
 - [Data immutability](https://github.com/cmda-tt/course-20-21/blob/master/examples/functional-patterns/immutability.md)
 - [Currying](https://en.wikipedia.org/wiki/Currying)
 - [Higher order functions](https://github.com/cmda-tt/course-20-21/blob/master/examples/functional-patterns/ho-functions.md)
-
-### Andere wiki's
-
-- [Functional Programming](https://github.com/theonejonahgold/functional-programming/wiki)
 
 Pas op voor de apen, ze kunnen bijten.

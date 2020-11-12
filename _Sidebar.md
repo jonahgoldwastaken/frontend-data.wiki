@@ -3,13 +3,13 @@
 ## Opdracht
 
 - [Home](https://github.com/theonejonahgold/frontend-data/wiki/Home)
-- [Debriefing 🐒](https://github.com/theonejonahgold/functional-programming/wiki/Debriefing-🐒)
-- [Concept 🦧](https://github.com/theonejonahgold/functional-programming/wiki/Concept-🦧)
+- [Debriefing 🐒](https://github.com/theonejonahgold/frontend-data/wiki/Debriefing-🐒)
+- [Concept 🦧](https://github.com/theonejonahgold/frontend-data/wiki/Concept-🦧)
 
 ## Dataverwerking
 
-- [Oefenen met survey data 🙈](https://github.com/theonejonahgold/functional-programming/wiki/Oefenen-met-survey-data-🙈)
-- [RDW Data verwerken 🦍](https://github.com/theonejonahgold/functional-programming/wiki/RDW-data-verwerken-🦍)
+- [Oefenen met survey data 🙈](https://github.com/theonejonahgold/frontend-data/wiki/Oefenen-met-survey-data-🙈)
+- [RDW Data verwerken 🦍](https://github.com/theonejonahgold/frontend-data/wiki/RDW-data-verwerken-🦍)
 
 ## D3
 
@@ -17,9 +17,9 @@
 
 ## Proces logboek
 
-- [Week 1 🙉](https://github.com/theonejonahgold/functional-programming/wiki/week-1-🙉)
-- [Week 2 🙊](https://github.com/theonejonahgold/functional-programming/wiki/week-2-🙊)
-- [Week 3 🐵](https://github.com/theonejonahgold/functional-programming/wiki/Week-3-🐵)
+- [Week 1 🙉](https://github.com/theonejonahgold/frontend-data/wiki/week-1-🙉)
+- [Week 2 🙊](https://github.com/theonejonahgold/frontend-data/wiki/week-2-🙊)
+- [Week 3 🐵](https://github.com/theonejonahgold/frontend-data/wiki/Week-3-🐵)
 
 ## Functional Programming Principes toegepast
 
