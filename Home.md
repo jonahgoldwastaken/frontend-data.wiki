@@ -19,9 +19,9 @@ Hieronder vindt je de inhoudsopgave. Deze bevindt zich ook rechts van de pagina.
 - [Oefenen met survey data 🙈](https://github.com/theonejonahgold/frontend-data/wiki/Oefenen-met-survey-data-🙈)
 - [RDW Data verwerken 🦍](https://github.com/theonejonahgold/frontend-data/wiki/RDW-data-verwerken-🦍)
 
-## D3
+## Datavisualisatie
 
-- [D3 leren](https://github.com/theonejonahgold/frontend-data/wiki/D3-leren)
+- [Datavisualisatie maken](https://github.com/theonejonahgold/frontend-data/wiki/Datavisualisatie-maken)
 
 ### Proces logboek
 
