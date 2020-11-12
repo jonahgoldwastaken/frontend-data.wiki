@@ -47,3 +47,19 @@ Ik heb de hele week nog niks gedaan aan m'n wiki, dus ben bang dat ik morgen de 
 - Interactiviteit toevoegen
 - Peer review doen
 - Wiki en readme bijwerken
+
+## 📅 Donderdag 12 november
+
+### Wat heb ik vandaag gedaan
+
+- Wiki afgerond
+- Repo afgerond
+- Peer review gedaan
+
+### Waar loop ik vast
+
+Helemaal nergens, op naar de beoordeling!!!
+
+### Wat ga ik morgen doen
+
+De beoordeling, en genieten van mijn vrijheid.
