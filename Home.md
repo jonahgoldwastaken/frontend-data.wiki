@@ -25,10 +25,10 @@ Hieronder vindt je de inhoudsopgave. Deze bevindt zich ook rechts van de pagina.
 
 ### Proces logboek
 
-- [Proces: week 1 🙉](https://github.com/theonejonahgold/frontend-data/wiki/Proces:-week-1-🙉)
-- [Proces: week 2 🙊](https://github.com/theonejonahgold/frontend-data/wiki/Proces:-week-2-🙊)
+- [Proces: week 1 🙉](https://github.com/theonejonahgold/frontend-data/wiki/Week-1-🙉)
+- [Proces: week 2 🙊](https://github.com/theonejonahgold/frontend-data/wiki/Week-2-🙊)
 - [Proces: week 3 🐵](https://github.com/theonejonahgold/frontend-data/wiki/Week-3-🐵)
-- [Proces: week 4 🐵](https://github.com/theonejonahgold/frontend-data/wiki/Week-4-🐒)
+- [Proces: week 4 🐒](https://github.com/theonejonahgold/frontend-data/wiki/Week-4-🐒)
 
 ## Functional Programming Principes toegepast
 
