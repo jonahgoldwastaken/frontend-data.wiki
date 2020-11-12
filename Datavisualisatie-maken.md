@@ -32,6 +32,18 @@ Hij vertelde me over de clock visualisations, radial/conic barcharts en polar sc
 
 Aan de hand van de termen die Robtert me heeft gestuurd, ben ik verder gegaan met onderzoeken naar manier om m'n concept tot werkelijkheid te brengen. Het eerste wat ik deed was de code die ik had omvormen naar een polar plot. Daar begon ik [vrijdag](https://github.com/theonejonahgold/frontend-data/commit/c48049f23c83ec0e6e0b33e8daaf678f4f3594c6) mee en maakte ik [maandag](https://github.com/theonejonahgold/frontend-data/commit/ebbb00802f37734d73335cd57da098ea0ac1ea45) af. Vanaf toen was het smooth sailing en heb ik in een paar dagen tijd de visualisatie [werkend gekregen met data](https://github.com/theonejonahgold/frontend-data/pull/2) en [interactiviteit toegevoegd](https://github.com/theonejonahgold/frontend-data/pull/3).
 
+## Opbouw chart app
+
+De app start wanneer de pagina wordt geladen, en bouwt alvast de klok en het formulier voor het veranderen van variabelen op terwijl de data van het RDW wordt ingeladen. Deze variabelen bepalen welke data wordt ingeladen, en zijn dus allemaal aan te passen met de controls die op de pagina staan. Bij elke verandering een van van deze controls, worden de variabelen bijgewerkt en de `onUpdate` function uitgevoerd. Deze function maakt de data gereed voor rendering en geeft de data door aan de renderer. De variabelen hebben een standaard waarde die bij het inladen van de website worden gebruikt. onUpdate wordt dus ook gecallt wanneer de data voor het eerst is ingeladen.
+
+De `render` function neemt de bruikbare data aan, en plot deze op de grafiek met een enkele D3 functional chain. Het formulier wordt ook geüpdate met de nieuwste waarden, zodat je weet met welke waardes je aan het werken bent. Dit allemaal gebeurt alleen in deze function, wat structuur geeft aan de app.
+
+Bij elke render wordt de data over svg `circle`s gezet, die op hun plek worden gezet door middel van een D3 lineRadial. Die berekent dus de locatie van de dot op basis van de openingstijd of sluitingstijd en de afstand tot de hotspot van het parkeergebied. De lineRadial converteert deze twee waardes naar een hoek en een radius op basis van twee schalen die mee zijn geconfigureerd bij de lineRadial. Wanneer een circle voor het eerst wordt aangemaakt, animeert deze vanuit het middenpunt van de grafiek naar zijn positie, en van oude naar nieuwe positie bij subsequente 'updates'. Dit vindt allemaal plaats in een `.join`, die een enter function en een update function heeft aangenomen. Exits worden niet geanimeerd. Er is zoveel data dat nog meer animaties extreem onoverzichtelijk wordt. Na de .join wordt er nog wat styling toegepast, wat buiten de update logica plaatsvindt, en event listeners voor de toaster toegepast. Die wordt namelijk getoond wanneer je over een circle heen hovert.
+
+Elk form element heeft natuurlijk een eigen variabele die wordt aangepast, dus voor elke variabele is een aparte function geschreven die de variabele update, en onUpdate uitvoert. De onUpdate neemt dan die geüpdate variabelen en past ze toe op de data-preparatie.
+
+Dit allemaal vindt plaats in de chartApp function, die wordt gerunt op het moment dat de webpagina is geladen. Zo blijft alles self-contained, overzichtelijk en makkelijk leesbaar.
+
 ## Wat heb ik geleerd?
 
 Ik heb veel geleerd over D3, en het toepassen van verschillende aspecten van D3 om alles te maken wat je wilt. Hier is een overzichtje van alles wat ik heb geleerd en toegepast van D3
