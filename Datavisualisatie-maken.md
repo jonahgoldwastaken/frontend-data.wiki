@@ -44,6 +44,14 @@ Elk form element heeft natuurlijk een eigen variabele die wordt aangepast, dus v
 
 Dit allemaal vindt plaats in de chartApp function, die wordt gerunt op het moment dat de webpagina is geladen. Zo blijft alles self-contained, overzichtelijk en makkelijk leesbaar.
 
+### Variabelen die interactief zijn
+
+- Huidige hotspot.
+- De keuze voor het tonen van opening- of sluitingstijd.
+- Het bereik van de getoonde uren.
+- Het bereik van de afstand tot de hotspot.
+- Het wel of niet tonen van de parkeergebieden zonder openingstijden.
+
 ## Wat heb ik geleerd?
 
 Ik heb veel geleerd over D3, en het toepassen van verschillende aspecten van D3 om alles te maken wat je wilt. Hier is een overzichtje van alles wat ik heb geleerd en toegepast van D3
