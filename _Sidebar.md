@@ -20,6 +20,7 @@
 - [Week 1 🙉](https://github.com/theonejonahgold/frontend-data/wiki/week-1-🙉)
 - [Week 2 🙊](https://github.com/theonejonahgold/frontend-data/wiki/week-2-🙊)
 - [Week 3 🐵](https://github.com/theonejonahgold/frontend-data/wiki/Week-3-🐵)
+- [week 4 🐵](https://github.com/theonejonahgold/frontend-data/wiki/Week-4-🐒)
 
 ## Functional Programming Principes toegepast
 
