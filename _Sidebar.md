@@ -2,7 +2,7 @@
 
 ## Opdracht
 
-- [Home](https://github.com/theonejonahgold/functional-programming/wiki/Home)
+- [Home](https://github.com/theonejonahgold/frontend-data/wiki/Home)
 - [Debriefing 🐒](https://github.com/theonejonahgold/functional-programming/wiki/Debriefing-🐒)
 - [Concept 🦧](https://github.com/theonejonahgold/functional-programming/wiki/Concept-🦧)
 
@@ -11,11 +11,15 @@
 - [Oefenen met survey data 🙈](https://github.com/theonejonahgold/functional-programming/wiki/Oefenen-met-survey-data-🙈)
 - [RDW Data verwerken 🦍](https://github.com/theonejonahgold/functional-programming/wiki/RDW-data-verwerken-🦍)
 
+## D3
+
+- [D3 leren](https://github.com/theonejonahgold/frontend-data/wiki/D3-leren)
+
 ## Proces logboek
 
-<<<<<<< HEAD
 - [Week 1 🙉](https://github.com/theonejonahgold/functional-programming/wiki/week-1-🙉)
 - [Week 2 🙊](https://github.com/theonejonahgold/functional-programming/wiki/week-2-🙊)
+- [Week 3 🐵](https://github.com/theonejonahgold/functional-programming/wiki/Week-3-🐵)
 
 ## Functional Programming Principes toegepast
 
@@ -26,11 +30,3 @@ Deze links verwijzen naar pagina's buiten deze wiki. Je zal de wiki dus verlaten
 - [Data immutability](https://github.com/cmda-tt/course-20-21/blob/master/examples/functional-patterns/immutability.md)
 - [Currying](https://en.wikipedia.org/wiki/Currying)
 - [Higher order functions](https://github.com/cmda-tt/course-20-21/blob/master/examples/functional-patterns/ho-functions.md)
-=======
-- [Week 3 🐵](https://github.com/theonejonahgold/functional-programming/wiki/Week-3-🐵)
-
-
-## Andere wiki's
-
-- [Functional Programming](https://github.com/theonejonahgold/functional-programming/wiki)
->>>>>>> ff7ee80 (docs: add other wiki links to home and sidebar)

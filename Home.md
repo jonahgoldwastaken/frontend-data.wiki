@@ -27,6 +27,7 @@ Hieronder vindt je de inhoudsopgave. Deze bevindt zich ook rechts van de pagina.
 
 - [Proces: week 1 🙉](https://github.com/theonejonahgold/functional-programming/wiki/Proces:-week-1-🙉)
 - [Proces: week 2 🙊](https://github.com/theonejonahgold/functional-programming/wiki/Proces:-week-2-🙊)
+- [Proces: week 3 🐵](https://github.com/theonejonahgold/frontend-data/wiki/Week-3-🐵)
 
 ## Functional Programming Principes toegepast
 
