@@ -19,6 +19,10 @@ Hieronder vindt je de inhoudsopgave. Deze bevindt zich ook rechts van de pagina.
 - [Oefenen met survey data 🙈](https://github.com/theonejonahgold/functional-programming/wiki/Oefenen-met-survey-data-🙈)
 - [RDW Data verwerken 🦍](https://github.com/theonejonahgold/functional-programming/wiki/RDW-data-verwerken-🦍)
 
+## D3
+
+- [D3 leren](https://github.com/theonejonahgold/frontend-data/wiki/D3-leren)
+
 ### Proces logboek
 
 - [Proces: week 1 🙉](https://github.com/theonejonahgold/functional-programming/wiki/Proces:-week-1-🙉)
