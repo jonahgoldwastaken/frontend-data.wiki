@@ -20,7 +20,7 @@ Over de uren gesproken, dat was nog wel een klein dingetje. Toen ik de teksten e
 
 Dan nog de tekst in het midden, die aangeeft welke hotspot is geselecteerd. Dat kan je blijkbaar met HTML tags doen als je deze in een zogeheten [foreignObject](http://developer.mozilla.org/en-US/docs/Web/SVG/Element/foreignObject) zet. Deze kan je makkelijk centreren met transform, dus het centreeren van dit element was appeltje eitje.
 
-Wat ik nu heb is een vierkante klok met uren en een tekst in het midden die de hotspot zal weergeven. Ik heb alleen geen flauw idee hoe ik verder moet. Ik doe alles van scratch, maar heb geen flauw idee of dit wel de beste aanpak is.
+Wat ik nu heb is [een vierkante klok met uren en een tekst in het midden die de hotspot zal weergeven](https://frontend-data-n28uzg7kk.vercel.app). Ik heb alleen geen flauw idee hoe ik verder moet. Ik doe alles van scratch, maar heb geen flauw idee of dit wel de beste aanpak is.
 
 ### Gesprek met Robert
 
