@@ -47,3 +47,29 @@ Met een extra avondje om de verloren tijd in te halen, heb ik de RDW data verwer
 Veel data is niet compleet, en dat heb ik eigenlijk gelaten zoals het is. De data zelf is verder erg schoon, en grotendeels consistent. Wanneer de data niet compleet is, laat ik dat zien door een onmogelijke waarde mee te geven, zoals Infinity voor de coördinaten van een parkeergebied en bepaalde string-waardes die expliciet vertellen dat een data-punt niet is ingevuld. Zo hoop ik het duidelijk te maken met D3 wanneer iets dus niet bestaat in een dataset.
 
 Als allerlaatste heb ik het project omgezet zodat ik D3 kan gaan gebruiken in een HTML bestand, dus nu is het alleen nog het concept verder uitwerken en het in D3 zetten. Dit proces kan je [hier vinden](https://github.com/theonejonahgold/frontend-data/wiki/Datavisualisatie-maken).
+
+### Toch niet zo smooth sailen
+
+Ik merkte bij het maken van de data-visualisatie dat ik echt teveel data inlaadde en dat wel **heel** veel data incompleet is. Ik moet dus heel wat data-verwerking weghalen en minder data inladen. Het was een leuke oefening om de data verwerkt te krijgen, maar het is tijd om de data echt bruikbaar te maken voor de dataset.
+
+De dataset mistte heel veel belangrijke informatie. De parking open dataset was bijvoorbeeld bijna helemaal leeg rondom Amsterdam. De capacity is ook nergens te bekennen. De OpeningHours blijken voornamelijk in de beschrijving verwerkt te zitten, waardoor ik iets moet verzinnen om de data daaruit te halen.
+
+Ik ga alleen de data filteren op of het geldige locaties heeft of niet. Dit doe ik omdat ik in mijn applicatie de gebruiker de keuze wil geven om de parkeergebieden zonder openingstijden te laten zien op de grafiek of niet. Anders wordt het beeld te vertekend.
+
+Hieronder vindt je de nieuwe diagrammen voor het verwerken van de data:
+
+![Datasets voordat ik ze heb verwerkt](docs/rdw_before_v2.png)
+
+> [Open de afbeelding](docs/rdw_before_v2.png)
+
+![De verwerkte dataset](docs/rdw_after_v2.png)
+
+> [Open de afbeelding](docs/rdw_after_v2.png)
+
+![De flow die de data doorloopt om verwerkt te worden](docs/rdw_flow_v2.png)
+
+> [Open de afbeelding](docs/rdw_flow_v2.png)
+
+### Wat gebeurt er met de ongeldige data?
+
+De data met niet-bestaande locaties wordt weggefilterd
