@@ -72,4 +72,4 @@ Hieronder vindt je de nieuwe diagrammen voor het verwerken van de data:
 
 ### Wat gebeurt er met de ongeldige data?
 
-De data met niet-bestaande locaties wordt weggefilterd
+De data met niet-bestaande locaties wordt weggefilterd, voor de rest laat ik de data filteren met variabelen in de chart website.
